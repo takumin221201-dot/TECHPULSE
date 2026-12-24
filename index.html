@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TECHPULSE | Technology News</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <h1>TECHPULSE<span>.</span></h1>
+
+        <nav>
+            <a href="#">ホーム</a>
+            <a href="#">最新ニュース</a>
+            <a href="#">トレンド</a>
+            <a href="#">お気に入り</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="welcome">
+            <p class="date">YOUR DAILY TECHNOLOGY UPDATE</p>
+            <h2>テクノロジーの<br>今を知る。</h2>
+            <p>世界中の最新ガジェット・テクノロジー情報をあなたに。</p>
+        </section>
+
+        <section class="news-section">
+            <div class="section-title">
+                <div>
+                    <p class="sub-title">LATEST UPDATES</p>
+                    <h2>最新ニュース</h2>
+                </div>
+                <a href="#">すべて見る →</a>
+            </div>
+            <div class="search-box">
+    <input
+        type="text"
+        id="news-search"
+        placeholder="ニュースを検索..."
+    >
+</div>
+
+<div id="category-filter" class="category-filter"></div>
+
+<div class="favorite-filter">
+    <button id="show-all">すべてのニュース</button>
+    <button id="show-favorites">★ お気に入り一覧</button>
+</div>
+
+<div class="news-grid">
+
+                <article class="news-card">
+                    <div class="news-image image-ai">AI</div>
+                    <div class="news-content">
+                        <p class="category">ARTIFICIAL INTELLIGENCE</p>
+                        <h3>AIの最新トレンドをチェック</h3>
+                        <p>世界のAI業界で注目される最新情報をお届け。</p>
+                    </div>
+                </article>
+
+                <article class="news-card">
+                    <div class="news-image image-pc">PC</div>
+                    <div class="news-content">
+                        <p class="category">COMPUTER</p>
+                        <h3>パソコンの最新技術</h3>
+                        <p>CPUやGPUなど、PC業界の最新動向。</p>
+                    </div>
+                </article>
+
+                <article class="news-card">
+                    <div class="news-image image-gadget">GADGET</div>
+                    <div class="news-content">
+                        <p class="category">GADGET</p>
+                        <h3>注目の最新ガジェット</h3>
+                        <p>これから話題になりそうな製品を紹介。</p>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 TECHPULSE. ALL RIGHTS RESERVED.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
