@@ -1,6 +1,51 @@
 [
     {
         "category": "AI",
+        "title": "「ギュられる」AI世代の考え方 - Yahoo!ニュース",
+        "source": "Yahoo!ニュース",
+        "summary": "「ギュられる」AI世代の考え方    Yahoo!ニュース",
+        "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/28/d0da469facf186c9a99457f2cdc76f369510c6f8cd42a203ec6358ca52cf265c.jpg",
+        "link": "https://news.yahoo.co.jp/pickup/6607909",
+        "date": "Mon, 28 Dec 2026 04:59:55 GMT"
+    },
+    {
+        "category": "AI",
+        "title": "トランプ氏、AI半導体の輸出規制強化法案に「署名しない」　米中関係に「深刻な打撃」与えると - BBC",
+        "source": "BBC",
+        "summary": "トランプ氏、AI半導体の輸出規制強化法案に「署名しない」　米中関係に「深刻な打撃」与えると    BBC",
+        "image": "https://ichef.bbci.co.uk/news/1200/branded_japanese/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
+        "link": "https://www.bbc.com/japanese/articles/cmpqqlyjjp9zo",
+        "date": "Mon, 28 Dec 2026 03:52:07 GMT"
+    },
+    {
+        "category": "AI",
+        "title": "AlpacaTech、金融事業者の顧客向けに相場ニュースを提供する新たなAIエージェントを開発 - PR TIMES",
+        "source": "PR TIMES",
+        "summary": "AlpacaTech、金融事業者の顧客向けに相場ニュースを提供する新たなAIエージェントを開発    PR TIMES",
+        "image": "https://prcdn.freetls.fastly.net/release_image/123546/157/123546-157-f88fb6b589794a2b96d82eb9facd956f-1200x630.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+        "link": "https://prtimes.com/main/html/rd/p/000000157.000123546.html",
+        "date": "Mon, 28 Dec 2026 01:00:02 GMT"
+    },
+    {
+        "category": "AI",
+        "title": "ChatGPTの広告、Search ConsoleのAIレポートほか 広報がおさえておきたい2026年の生成AIニュース - 共同通信PRワイヤー",
+        "source": "共同通信PRワイヤー",
+        "summary": "ChatGPTの広告、Search ConsoleのAIレポートほか 広報がおさえておきたい2026年の生成AIニュース    共同通信PRワイヤー",
+        "image": "https://kyodonewsprwire.jp/corp/wp-kyodonewsprwire/wp-content/uploads/2026/12/aiweekly20261228-thumbnail.jpg",
+        "link": "https://kyodonewsprwire.jp/corp/shioj/13737/",
+        "date": "Sun, 27 Dec 2026 23:05:02 GMT"
+    },
+    {
+        "category": "AI",
+        "title": "Windows 11、Microsoft 365未加入ではメモ帳とペイントのAIをブロック - Pasquale Pillitteri",
+        "source": "Pasquale Pillitteri",
+        "summary": "Windows 11、Microsoft 365未加入ではメモ帳とペイントのAIをブロック    Pasquale Pillitteri",
+        "image": "",
+        "link": "https://pasqualepillitteri.it/ja/news/49085/windows-11-notepad-paint-ai-microsoft-365",
+        "date": "Mon, 28 Dec 2026 15:33:42 GMT"
+    },
+    {
+        "category": "AI",
         "title": "裁判所への提出書類で判明、メタはAI向けニュースコンテンツのライセンスに年間1億ドル超を支出 - Business Insider Japan",
         "source": "Business Insider Japan",
         "summary": "裁判所への提出書類で判明、メタはAI向けニュースコンテンツのライセンスに年間1億ドル超を支出    Business Insider Japan",
@@ -10,30 +55,30 @@
     },
     {
         "category": "AI",
-        "title": "ビル・ゲイツが警鐘「AIで仕事は永久に失われる」 リスキリングが無意味になる時代の生存戦略 - Yahoo!ニュース",
-        "source": "Yahoo!ニュース",
-        "summary": "ビル・ゲイツが警鐘「AIで仕事は永久に失われる」 リスキリングが無意味になる時代の生存戦略    Yahoo!ニュース",
-        "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261226-00109990-forbes-000-1-view.jpg?exp=10800",
-        "link": "https://news.yahoo.co.jp/articles/a455beabccfa6568aa6565ce3932e87663218060",
-        "date": "Sat, 26 Dec 2026 03:00:00 GMT"
+        "title": "中国「AI法」が審議入り 世界のルール作り主導もねらいか | NHKニュース | ＡＩ・ネット・ＩＴ、中国 - NHKニュース",
+        "source": "NHKニュース",
+        "summary": "中国「AI法」が審議入り 世界のルール作り主導もねらいか | NHKニュース | ＡＩ・ネット・ＩＴ、中国    NHKニュース",
+        "image": "",
+        "link": "https://news.web.nhk/newsweb/na/nd-20261228de99086",
+        "date": "Mon, 28 Dec 2026 10:23:45 GMT"
     },
     {
         "category": "AI",
-        "title": "【ＡＩニュース】中国商務部、日系２社を行政処分 ガリウム無許可輸出 - 新華網日本語",
-        "source": "新華網日本語",
-        "summary": "【ＡＩニュース】中国商務部、日系２社を行政処分 ガリウム無許可輸出    新華網日本語",
+        "title": "AIで検査効率化めざす - 公明党",
+        "source": "公明党",
+        "summary": "AIで検査効率化めざす    公明党",
         "image": "",
-        "link": "https://jp.news.cn/20261224/d5fb650a059445208f540def1c0ad63c/c.html",
-        "date": "Thu, 24 Dec 2026 05:41:00 GMT"
+        "link": "https://www.komei.or.jp/komeinews/p517544/",
+        "date": "Sat, 26 Dec 2026 08:00:00 GMT"
     },
     {
         "category": "AI",
-        "title": "カリフォルニア州、1月1日から透かしなしAIモデルの提供を禁止 - Pasquale Pillitteri",
-        "source": "Pasquale Pillitteri",
-        "summary": "カリフォルニア州、1月1日から透かしなしAIモデルの提供を禁止    Pasquale Pillitteri",
-        "image": "",
-        "link": "https://pasqualepillitteri.it/ja/news/48290/california-sukashi-nashi-ai-model-hosting-kinshi",
-        "date": "Sun, 27 Dec 2026 09:50:41 GMT"
+        "title": "マイクロソフトの包括的AI安全法など5つの対策、2027年上半期の米可決を要求！ - DXマガジン",
+        "source": "DXマガジン",
+        "summary": "マイクロソフトの包括的AI安全法など5つの対策、2027年上半期の米可決を要求！    DXマガジン",
+        "image": "https://dxmagazine.jp/cp/wp-content/uploads/2026/12/image-1-20.jpg",
+        "link": "https://dxmagazine.jp/news/2669ko6426/",
+        "date": "Mon, 28 Dec 2026 16:50:44 GMT"
     },
     {
         "category": "AI",
@@ -45,76 +90,58 @@
         "date": "Fri, 25 Dec 2026 23:00:00 GMT"
     },
     {
-        "category": "AI",
-        "title": "数学の難問解くAI・画期的な膵臓がん薬…26年の科学ニュース3選 - 日本経済新聞",
-        "source": "日本経済新聞",
-        "summary": "数学の難問解くAI・画期的な膵臓がん薬…26年の科学ニュース3選    日本経済新聞",
-        "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4073322022122026000000-3.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&w=1200&s=52083bb48b0da65b76511524870f6792",
-        "link": "https://www.nikkei.com/article/DGXZQOSG188310Y6A211C2000000/",
-        "date": "Sat, 26 Dec 2026 17:00:00 GMT"
-    },
-    {
-        "category": "AI",
-        "title": "#103 2026年前半の半導体業界！Switch 2が1万円値上げ。プロの市場予想も1.5倍に！ - Howl.link",
-        "source": "Howl.link",
-        "summary": "#103 2026年前半の半導体業界！Switch 2が1万円値上げ。プロの市場予想も1.5倍に！    Howl.link",
-        "image": "https://ogp-image.voicy.jp/ogp-image/story/0/1043314/8760276",
-        "link": "https://t.co/ymUoDtnG4J",
-        "date": "Sun, 27 Dec 2026 22:02:03 GMT"
-    },
-    {
-        "category": "AI",
-        "title": "中国の決済企業50社超にサイバー攻撃、ＡＩ悪用 1社で数十万ドルの被害も＝財新（ロイター） - Yahoo!ニュース",
-        "source": "Yahoo!ニュース",
-        "summary": "中国の決済企業50社超にサイバー攻撃、ＡＩ悪用 1社で数十万ドルの被害も＝財新（ロイター）    Yahoo!ニュース",
-        "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261227-00000014-reut-000-1-view.jpg?exp=10800",
-        "link": "https://news.yahoo.co.jp/articles/5b9ec996ab0145c4ac21f2d877e8b9bef5510828",
-        "date": "Sun, 27 Dec 2026 06:13:02 GMT"
-    },
-    {
-        "category": "AI",
-        "title": "経費精算も電話受付もAIに 日経225で「エージェント本番運用」を確認できた18社 - ITmedia",
+        "category": "スマートフォン",
+        "title": "FeliCa対応のミッドレンジ「moto g37j」が27％オフの2万7999円から - ITmedia Mobile - ITmedia",
         "source": "ITmedia",
-        "summary": "経費精算も電話受付もAIに 日経225で「エージェント本番運用」を確認できた18社    ITmedia",
-        "image": "https://image.itmedia.co.jp/enterprise/articles/2612/25/cover_news038.jpg",
-        "link": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news038.html",
-        "date": "Thu, 24 Dec 2026 22:00:00 GMT"
+        "summary": "FeliCa対応のミッドレンジ「moto g37j」が27％オフの2万7999円から - ITmedia Mobile    ITmedia",
+        "image": "https://image.itmedia.co.jp/mobile/articles/2612/28/l_amazon_m7k2p9q1171400-01.jpg",
+        "link": "https://www.itmedia.co.jp/mobile/articles/2612/28/news068.html",
+        "date": "Mon, 28 Dec 2026 08:15:00 GMT"
     },
     {
-        "category": "AI",
-        "title": "SK hynixがHBM4Eの量産を開始、予定を前倒し - Pasquale Pillitteri",
-        "source": "Pasquale Pillitteri",
-        "summary": "SK hynixがHBM4Eの量産を開始、予定を前倒し    Pasquale Pillitteri",
+        "category": "スマートフォン",
+        "title": "D-SPORT、コペン（LA400K/A）完全専用設計「スマートフォンホルダー」 - Car Watch",
+        "source": "Car Watch",
+        "summary": "D-SPORT、コペン（LA400K/A）完全専用設計「スマートフォンホルダー」    Car Watch",
+        "image": "https://car.watch.impress.co.jp/img/car/list/2168/504/004.jpg",
+        "link": "https://car.watch.impress.co.jp/docs/news/2168504.html",
+        "date": "Mon, 28 Dec 2026 03:49:12 GMT"
+    },
+    {
+        "category": "スマートフォン",
+        "title": "ディズニーキャラクターデザインのスマートフォン用カードウォレットが2027年1月6日より発売 - au Webポータル",
+        "source": "au Webポータル",
+        "summary": "ディズニーキャラクターデザインのスマートフォン用カードウォレットが2027年1月6日より発売    au Webポータル",
+        "image": "https://portal.auone.jp/media/thumbnails/2026/12/28/https___news_jp_i_1510324845563396645_w700.webp",
+        "link": "https://article.auone.jp/c2450ec2-78b5-4a04-8644-07cb5dd4ae78",
+        "date": "Mon, 28 Dec 2026 16:51:43 GMT"
+    },
+    {
+        "category": "スマートフォン",
+        "title": "最近のスマートフォン、高くなったと思いませんか？ - 選挙ドットコム",
+        "source": "選挙ドットコム",
+        "summary": "最近のスマートフォン、高くなったと思いませんか？    選挙ドットコム",
         "image": "",
-        "link": "https://pasqualepillitteri.it/ja/news/48500/sk-hynix-hbm4e-ryosan-kaishi",
-        "date": "Sun, 27 Dec 2026 15:15:16 GMT"
+        "link": "https://go2senkyo.com/seijika/197945/posts/1627569",
+        "date": "Mon, 28 Dec 2026 18:09:32 GMT"
     },
     {
         "category": "スマートフォン",
-        "title": "折りたたみ「iPhone Duo」と「Galaxy Z Fold8」を徹底比較　UI、ヒンジ、カメラの決定的な違いとは？（1/3 ページ） - ITmedia Mobile - ITmedia",
-        "source": "ITmedia",
-        "summary": "折りたたみ「iPhone Duo」と「Galaxy Z Fold8」を徹底比較　UI、ヒンジ、カメラの決定的な違いとは？（1/3 ページ） - ITmedia Mobile    ITmedia",
-        "image": "https://image.itmedia.co.jp/mobile/articles/2612/27/cover_news005.jpg",
-        "link": "https://www.itmedia.co.jp/mobile/spv/2612/27/news005.html",
-        "date": "Sun, 27 Dec 2026 01:00:00 GMT"
+        "title": "2026年にまさかの「Windows 10 Mobile」新作アプリ爆誕!? 眠っていた懐かしスマホがハイレゾ音楽専用機になる「reTONE」の衝撃 - ASCII.jp",
+        "source": "ASCII.jp",
+        "summary": "2026年にまさかの「Windows 10 Mobile」新作アプリ爆誕!? 眠っていた懐かしスマホがハイレゾ音楽専用機になる「reTONE」の衝撃    ASCII.jp",
+        "image": "https://ascii.jp/img/2026/12/14/4565491/xl/be4fa3166a069dd5.jpg?20200122",
+        "link": "https://ascii.jp/elem/000/004/460/4460814/",
+        "date": "Mon, 28 Dec 2026 03:00:00 GMT"
     },
     {
         "category": "スマートフォン",
-        "title": "ムーミンのスマートフォンゲーム3作品 運営会社変更のお知らせ - ムーミン公式サイト | Moomin Official Website",
-        "source": "ムーミン公式サイト | Moomin Official Website",
-        "summary": "ムーミンのスマートフォンゲーム3作品 運営会社変更のお知らせ    ムーミン公式サイト | Moomin Official Website",
-        "image": "https://cache.moomin.co.jp/storage/news//062c03bafe642ceb5ab496cd0c76507f49ac2a521798160757.jpg",
-        "link": "https://www.moomin.co.jp/news/others/6b2dc17506670",
-        "date": "Fri, 25 Dec 2026 07:18:52 GMT"
-    },
-    {
-        "category": "スマートフォン",
-        "title": "ダイソーで「透明なスマホの充電環境」を550円でそろえてみた 激安セットは実用に耐えるのか？（ITmedia Mobile） - Yahoo!ニュース",
-        "source": "Yahoo!ニュース",
-        "summary": "ダイソーで「透明なスマホの充電環境」を550円でそろえてみた 激安セットは実用に耐えるのか？（ITmedia Mobile）    Yahoo!ニュース",
-        "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261226-00000016-zdn_m-000-2-view.jpg?exp=10800",
-        "link": "https://news.yahoo.co.jp/articles/70cc0932bb01e0fb95a1adbfa86f0707d6c4e5c9?page=2",
-        "date": "Sat, 26 Dec 2026 02:05:13 GMT"
+        "title": "モトローラの新折りたたみはiPhone Duoより小さい？　日本法人が予告、1月8日発表へ - Infoseek",
+        "source": "Infoseek",
+        "summary": "モトローラの新折りたたみはiPhone Duoより小さい？　日本法人が予告、1月8日発表へ    Infoseek",
+        "image": "https://media.image.infoseek.co.jp/isnews/photos/itmedia_mobile/itmedia_mobile_20261228074_0.jpg",
+        "link": "https://news.infoseek.co.jp/article/itmedia_mobile_20261228074/",
+        "date": "Mon, 28 Dec 2026 12:36:38 GMT"
     },
     {
         "category": "スマートフォン",
@@ -127,48 +154,12 @@
     },
     {
         "category": "スマートフォン",
-        "title": "「SoftBank Free Style」から 「MIVEケースマ」を12月25日に発売 「REDMAGIC 12 Pro」を1月上旬以降に発売 - ソフトバンク",
-        "source": "ソフトバンク",
-        "summary": "「SoftBank Free Style」から 「MIVEケースマ」を12月25日に発売 「REDMAGIC 12 Pro」を1月上旬以降に発売    ソフトバンク",
-        "image": "https://www.softbank.jp/site/set/common/shared/img/icon_softbank.gif",
-        "link": "https://www.softbank.jp/mobile/info/personal/news/product/20261225a/",
-        "date": "Fri, 25 Dec 2026 02:46:51 GMT"
-    },
-    {
-        "category": "スマートフォン",
-        "title": "Xiaomi（シャオミ）製SIMフリースマートフォンがAmazonでお買い得！ - INTERNET Watch",
-        "source": "INTERNET Watch",
-        "summary": "Xiaomi（シャオミ）製SIMフリースマートフォンがAmazonでお買い得！    INTERNET Watch",
-        "image": "https://internet.watch.impress.co.jp/img/iw/list/2167/910/i-261225-Xiaomi_1222.jpg",
-        "link": "https://internet.watch.impress.co.jp/docs/shopping/2167910.html",
-        "date": "Fri, 25 Dec 2026 01:30:00 GMT"
-    },
-    {
-        "category": "スマートフォン",
-        "title": "AIの台頭でITの主役を降りたスマートフォン、次に目指す進化とは（2ページ目） - 日経クロステック",
-        "source": "日経クロステック",
-        "summary": "AIの台頭でITの主役を降りたスマートフォン、次に目指す進化とは（2ページ目）    日経クロステック",
-        "image": "https://xtech.nikkei.com/atcl/nxt/column/18/00745/122300287/topm.jpg?20220512",
-        "link": "https://xtech.nikkei.com/atcl/nxt/column/18/00745/122300287/?P=2",
-        "date": "Thu, 24 Dec 2026 20:00:00 GMT"
-    },
-    {
-        "category": "スマートフォン",
-        "title": "個人向け資産運用サービス「ALTERNA(オルタナ)」スマートフォンアプリの提供をスタート - ｄメニューニュース",
-        "source": "ｄメニューニュース",
-        "summary": "個人向け資産運用サービス「ALTERNA(オルタナ)」スマートフォンアプリの提供をスタート    ｄメニューニュース",
-        "image": "https://img.topics.smt.news.goo.ne.jp/picture/echolocation/m_echolocation-8941.jpeg",
-        "link": "https://topics.smt.docomo.ne.jp/article/echolocation/business/echolocation-8941",
-        "date": "Fri, 25 Dec 2026 03:09:00 GMT"
-    },
-    {
-        "category": "スマートフォン",
-        "title": "iKKO MindOne Pro ミニレビュー：ほぼ正方形の個性派スマホ、何に使う？ - OREFOLDER",
-        "source": "OREFOLDER",
-        "summary": "iKKO MindOne Pro ミニレビュー：ほぼ正方形の個性派スマホ、何に使う？    OREFOLDER",
-        "image": "https://orefolder.jp/wp-content/uploads/2026/12/5891.jpg",
-        "link": "https://orefolder.jp/2026/12/ikko-mindone-pro-review/",
-        "date": "Sat, 26 Dec 2026 10:02:59 GMT"
+        "title": "スマートフォン用フィルターの世界市場（2026年～2032年）、市場規模（BAWフィルター、SAWフィルター）・分析レポートを発表 - アットプレス",
+        "source": "アットプレス",
+        "summary": "スマートフォン用フィルターの世界市場（2026年～2032年）、市場規模（BAWフィルター、SAWフィルター）・分析レポートを発表    アットプレス",
+        "image": "https://www.atpress.ne.jp/attachments/wvAr7EWAkDkGsmxraGvM.png",
+        "link": "https://www.atpress.ne.jp/news/6491792",
+        "date": "Mon, 28 Dec 2026 07:00:00 GMT"
     },
     {
         "category": "スマートフォン",
@@ -180,49 +171,40 @@
         "date": "Sun, 27 Dec 2026 05:18:00 GMT"
     },
     {
-        "category": "PC",
-        "title": "iPhone DuoみたいなWindowsパソコン…Lenovoが夢かなえるかも！ - Gizmodo",
-        "source": "Gizmodo",
-        "summary": "iPhone DuoみたいなWindowsパソコン…Lenovoが夢かなえるかも！    Gizmodo",
-        "image": "https://media.loom-app.com/loom/2026/12/25/55df93b1-82a3-41f6-9736-8fffbc641a5e/original.jpg?w=1200&h=630",
-        "link": "https://www.gizmodo.jp/article/lenovo-yoga-foldable-concept-windows-pc/",
-        "date": "Sat, 26 Dec 2026 11:00:00 GMT"
+        "category": "スマートフォン",
+        "title": "iKKO MindOne Pro ミニレビュー：ほぼ正方形の個性派スマホ、何に使う？ - OREFOLDER",
+        "source": "OREFOLDER",
+        "summary": "iKKO MindOne Pro ミニレビュー：ほぼ正方形の個性派スマホ、何に使う？    OREFOLDER",
+        "image": "https://orefolder.jp/wp-content/uploads/2026/12/5891.jpg",
+        "link": "https://orefolder.jp/2026/12/ikko-mindone-pro-review/",
+        "date": "Sat, 26 Dec 2026 10:02:59 GMT"
     },
     {
         "category": "PC",
-        "title": "Core i7-11700+16GBメモリ搭載のHP製デスクトップPCが47,520円、Qualitの中古Bランク品が期間限定セール - AKIBA PC Hotline!",
-        "source": "AKIBA PC Hotline!",
-        "summary": "Core i7-11700+16GBメモリ搭載のHP製デスクトップPCが47,520円、Qualitの中古Bランク品が期間限定セール    AKIBA PC Hotline!",
-        "image": "https://akiba-pc.watch.impress.co.jp/img/ah/list/2168/323/a1.jpg",
-        "link": "https://akiba-pc.watch.impress.co.jp/docs/usedpc_hotline/2168323.html",
-        "date": "Sat, 26 Dec 2026 03:00:00 GMT"
+        "title": "3万円台前半で買える！PentiumのミニPCがAmazonで期間限定セール [Sponsored] - PC Watch",
+        "source": "PC Watch",
+        "summary": "3万円台前半で買える！PentiumのミニPCがAmazonで期間限定セール [Sponsored]    PC Watch",
+        "image": "https://pc.watch.impress.co.jp/img/pcw/list/2167/531/02.jpg",
+        "link": "https://pc.watch.impress.co.jp/docs/topic/special/2167531.html",
+        "date": "Sun, 27 Dec 2026 23:45:00 GMT"
     },
     {
         "category": "PC",
-        "title": "パソコン工房、白いゲーミングノートPCに32GB・最大2TBモデル追加 - ASCII.jp",
+        "title": "レノボのPC福袋が販売スタート！ 14型ThinkPad＋周辺機器入りで40%オフ - ASCII.jp",
         "source": "ASCII.jp",
-        "summary": "パソコン工房、白いゲーミングノートPCに32GB・最大2TBモデル追加    ASCII.jp",
-        "image": "https://ascii.jp/img/2026/12/28/4572034/xl/161f24b22cba81ca.jpg?20200122",
-        "link": "https://ascii.jp/elem/000/004/464/4464712/",
-        "date": "Sun, 27 Dec 2026 22:00:00 GMT"
+        "summary": "レノボのPC福袋が販売スタート！ 14型ThinkPad＋周辺機器入りで40%オフ    ASCII.jp",
+        "image": "https://ascii.jp/img/2026/12/25/4571005/xl/1e127471420605c6.jpg?20200122",
+        "link": "https://ascii.jp/elem/000/004/464/4464436/",
+        "date": "Sun, 27 Dec 2026 11:00:00 GMT"
     },
     {
         "category": "PC",
-        "title": "ユニットコム、「iiyama PC」ブランドより「LEVELθ」の15.6型ゲーミングノートPC 6機種 - kakaku.com",
-        "source": "kakaku.com",
-        "summary": "ユニットコム、「iiyama PC」ブランドより「LEVELθ」の15.6型ゲーミングノートPC 6機種    kakaku.com",
-        "image": "https://img1.kakaku.k-img.com/Images/news_icv/1200x630/2026122/20261225180123_627_.jpg",
-        "link": "https://news.kakaku.com/prdnews/cd=pc/ctcd=0020/id=161337/",
-        "date": "Fri, 25 Dec 2026 09:10:00 GMT"
-    },
-    {
-        "category": "PC",
-        "title": "パソコン工房、折りたたみ式スタンド内蔵のゲーミングノートにRyzen AI 7 450搭載モデル - マイナビニュース",
-        "source": "マイナビニュース",
-        "summary": "パソコン工房、折りたたみ式スタンド内蔵のゲーミングノートにRyzen AI 7 450搭載モデル    マイナビニュース",
-        "image": "https://news.mynavi.jp/article/20261224-5602333/ogp_images/ogp.jpg",
-        "link": "https://news.mynavi.jp/article/20261224-5602333/",
-        "date": "Thu, 24 Dec 2026 10:11:00 GMT"
+        "title": "RTX 5090搭載ゲーミングPCが23万円引き！ 12月29日限定 - ASCII.jp",
+        "source": "ASCII.jp",
+        "summary": "RTX 5090搭載ゲーミングPCが23万円引き！ 12月29日限定    ASCII.jp",
+        "image": "https://ascii.jp/img/2026/12/25/4570733/xl/3e931adb2c7b9b92.png?20200122",
+        "link": "https://ascii.jp/elem/000/004/464/4464222/",
+        "date": "Mon, 28 Dec 2026 15:00:00 GMT"
     },
     {
         "category": "PC",
@@ -235,12 +217,30 @@
     },
     {
         "category": "PC",
-        "title": "パソコン工房、2027年元日から初売り。自作PC向け組立キット福袋の抽選販売も - PC Watch",
+        "title": "【Hothotレビュー】 バイオUと同じサイズ感で最新3Dゲームがゴリゴリ動く「GPD WIN Mini Ultra」 - PC Watch",
         "source": "PC Watch",
-        "summary": "パソコン工房、2027年元日から初売り。自作PC向け組立キット福袋の抽選販売も    PC Watch",
-        "image": "https://pc.watch.impress.co.jp/img/pcw/list/2168/048/01.jpg",
-        "link": "https://pc.watch.impress.co.jp/docs/news/2168048.html",
-        "date": "Fri, 25 Dec 2026 07:45:45 GMT"
+        "summary": "【Hothotレビュー】 バイオUと同じサイズ感で最新3Dゲームがゴリゴリ動く「GPD WIN Mini Ultra」    PC Watch",
+        "image": "https://pc.watch.impress.co.jp/img/pcw/list/2167/884/28.jpg",
+        "link": "https://pc.watch.impress.co.jp/docs/column/hothot/2167884.html",
+        "date": "Sun, 27 Dec 2026 21:03:00 GMT"
+    },
+    {
+        "category": "PC",
+        "title": "Ryzen 5 PRO 4650Uを搭載した「ThinkPad E15 Gen2」が39,980円、パソコン工房でBランク中古品が販売中 - ｄメニューニュース",
+        "source": "ｄメニューニュース",
+        "summary": "Ryzen 5 PRO 4650Uを搭載した「ThinkPad E15 Gen2」が39,980円、パソコン工房でBランク中古品が販売中    ｄメニューニュース",
+        "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZnFZT1QtSHpsZG9mYlZuN1FKRmw5eGpnRVZ0a3NQNC1JRGtqaTZ1elNvQXhSRndGYW9obnp1blN3YVlqRE5sWEFlbi1VaW40RXJiVjJYVFQ3bXZKWXdkY3MyeWVycHlXbmJfWk1rXzVoUExaLXI3dm5NWVdCZTJnaUttby1Xc1lL0gGOAUFVX3lxTE1UQk9DbFIxc1FqMHlFaURfV2hWWFFnejg3WlR3V21RYmRnTndtajhiZnFmbGpnQmFGWTZmbjRUMko2azd0YUtWWmN2UnBSRTRURFN0ajM0VS1iRmxYWEtsd0RGbEt3TjBiNFlVTzBuYXdyR2lfZzFPVklLMEREMkFqcjN1NGtvdWFNMWhCZ2c?oc=5",
+        "date": "Mon, 28 Dec 2026 22:23:35 GMT"
+    },
+    {
+        "category": "PC",
+        "title": "iPhone DuoみたいなWindowsパソコン…Lenovoが夢かなえるかも！ - Gizmodo",
+        "source": "Gizmodo",
+        "summary": "iPhone DuoみたいなWindowsパソコン…Lenovoが夢かなえるかも！    Gizmodo",
+        "image": "https://media.loom-app.com/loom/2026/12/25/55df93b1-82a3-41f6-9736-8fffbc641a5e/original.jpg?w=1200&h=630",
+        "link": "https://www.gizmodo.jp/article/lenovo-yoga-foldable-concept-windows-pc/",
+        "date": "Sat, 26 Dec 2026 11:00:00 GMT"
     },
     {
         "category": "PC",
@@ -253,21 +253,21 @@
     },
     {
         "category": "PC",
-        "title": "パソコン工房、2027年元日から初売り。自作PC向け組立キット福袋の抽選販売も (PC Watch) - Yahoo!ニュース",
-        "source": "Yahoo!ニュース",
-        "summary": "パソコン工房、2027年元日から初売り。自作PC向け組立キット福袋の抽選販売も (PC Watch)    Yahoo!ニュース",
-        "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3VbmSmBtklw3GvXFJcROJ4z1RyNIpSDYgOL_vtS0H0pKpHNUx-crD6vc0gHvyKkLQvgig8NUe8XfNAagcPIcbHey19GpvjbRXnywd2ZbhPqCEROV9r0O8jsViX1emAUgW",
-        "link": "https://news.yahoo.co.jp/articles/f0c318bda52f2546497693f627281ea85fdee9a4/images/000",
-        "date": "Fri, 25 Dec 2026 08:56:43 GMT"
+        "title": "コスパ重視ならこの1台！IdeaPad Slim 3i Gen 11 実機レビュー - the比較",
+        "source": "the比較",
+        "summary": "コスパ重視ならこの1台！IdeaPad Slim 3i Gen 11 実機レビュー    the比較",
+        "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54WkotNmg5NEx2R3NXUlBXa3M1VDB4dk55NVpjZXd4MFlZclAtT2FHVzU0NHZ3U1J5YUtPaDlocU5SY2FISUxpbEtUcTZMUmlueHp3YkhKVzNVamFPVzkzV0F6S3V6UnpwckVUVC1wSQ?oc=5",
+        "date": "Sun, 27 Dec 2026 04:21:14 GMT"
     },
     {
         "category": "PC",
-        "title": "RTX 5090搭載ゲーミングPCが特価、パソコンショップSEVENの年末セール - ニコニコニュース",
-        "source": "ニコニコニュース",
-        "summary": "RTX 5090搭載ゲーミングPCが特価、パソコンショップSEVENの年末セール    ニコニコニュース",
-        "image": "",
-        "link": "https://news.nicovideo.jp/watch/nw20183477?news_ref=search_search",
-        "date": "Sun, 27 Dec 2026 15:12:04 GMT"
+        "title": "17型で1.38kg、16型で約1.2kgの軽量ノートPC「LG gram Pro」3機種 Core Ultra 7／Ryzen AI 7搭載 - マイナビニュース",
+        "source": "マイナビニュース",
+        "summary": "17型で1.38kg、16型で約1.2kgの軽量ノートPC「LG gram Pro」3機種 Core Ultra 7／Ryzen AI 7搭載    マイナビニュース",
+        "image": "https://news.mynavi.jp/article/20261226-5605351/ogp_images/ogp.jpg",
+        "link": "https://news.mynavi.jp/article/20261226-5605351/",
+        "date": "Sat, 26 Dec 2026 04:00:33 GMT"
     },
     {
         "category": "ゲーム・VR",
@@ -277,15 +277,6 @@
         "image": "https://assets.moguravr.com/uploads/2026/12/d63628a25eae9e71dd83f40badf582bb-kix.ln06vtkkbv31.webp",
         "link": "https://www.moguravr.com/deep-marrow-games-marrowdeep-extraction-hunt-quest/",
         "date": "Tue, 15 Dec 2026 08:00:00 GMT"
-    },
-    {
-        "category": "ゲーム・VR",
-        "title": "冷凍カツオの鮮度や品質を見分けるVRゲーム「推しカツ‼」を開発 | テクノロジー・材料 - TSUKUBA JOURNAL - 筑波大学",
-        "source": "筑波大学",
-        "summary": "冷凍カツオの鮮度や品質を見分けるVRゲーム「推しカツ‼」を開発 | テクノロジー・材料 - TSUKUBA JOURNAL    筑波大学",
-        "image": "https://www.tsukuba.ac.jp/journal/images/p20261218150000.jpg",
-        "link": "https://www.tsukuba.ac.jp/journal/technology-materials/20261218150000.html",
-        "date": "Fri, 18 Dec 2026 06:00:00 GMT"
     },
     {
         "category": "ゲーム・VR",
@@ -307,20 +298,20 @@
     },
     {
         "category": "ゲーム・VR",
-        "title": "ヘルカイザー亮がサムライに！？『遊戯王 TAG FORCE GX』釣りやVRダンジョン探索と称したRPG風のものなど、ミニゲーム情報公開 - Game*Spark",
+        "title": "ニューヨーク市警がVRトレーニングを導入―過去にはVRゲームで若者向けプログラムも実施 - Game*Spark",
         "source": "Game*Spark",
-        "summary": "ヘルカイザー亮がサムライに！？『遊戯王 TAG FORCE GX』釣りやVRダンジョン探索と称したRPG風のものなど、ミニゲーム情報公開    Game*Spark",
-        "image": "https://www.gamespark.jp/imgs/ogp_f/1234868.png",
-        "link": "https://www.gamespark.jp/article/2026/12/25/176533.html",
-        "date": "Fri, 25 Dec 2026 10:30:03 GMT"
+        "summary": "ニューヨーク市警がVRトレーニングを導入―過去にはVRゲームで若者向けプログラムも実施    Game*Spark",
+        "image": "https://www.gamespark.jp/imgs/ogp_f/1221983.png",
+        "link": "https://www.gamespark.jp/article/2026/11/21/175145.html",
+        "date": "Sat, 21 Nov 2026 08:00:00 GMT"
     },
     {
         "category": "ゲーム・VR",
         "title": "画像ギャラリー No.001 | ソーセージのVRゲームが，じわじわ熱くなっている。年明けの世界配信に向けた「Made in Japan XR Project」お披露目イベントレポート - 4Gamer.net",
         "source": "4Gamer.net",
         "summary": "画像ギャラリー No.001 | ソーセージのVRゲームが，じわじわ熱くなっている。年明けの世界配信に向けた「Made in Japan XR Project」お披露目イベントレポート    4Gamer.net",
-        "image": "https://www.4gamer.net/games/991/G999101/20261214012/SS/001.jpg",
-        "link": "https://www.4gamer.net/games/991/G999101/20261214012/screenshot.html?num=001",
+        "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcEp6M0F5NHZXWUw4RGhEcGI2cEg2cWtOTmNBYmNxWWt3Sng3U3VaZXF4LW5zRTBTU0dGa2ZiMVRjY2pRVkZqOGdpQ09CVW5BWldrcUVoUGdCaUVPYW5TTGNybVg5R2pnYkp6U1pkWjl1MzdjMGdVMXpZNzNhSTB2Y3ZR?oc=5",
         "date": "Thu, 17 Dec 2026 08:00:00 GMT"
     },
     {
@@ -334,47 +325,92 @@
     },
     {
         "category": "ゲーム・VR",
-        "title": "ニューヨーク市警がVRトレーニングを導入―過去にはVRゲームで若者向けプログラムも実施 - Game*Spark",
+        "title": "ヘルカイザー亮がサムライに！？『遊戯王 TAG FORCE GX』釣りやVRダンジョン探索と称したRPG風のものなど、ミニゲーム情報公開 - Game*Spark",
         "source": "Game*Spark",
-        "summary": "ニューヨーク市警がVRトレーニングを導入―過去にはVRゲームで若者向けプログラムも実施    Game*Spark",
-        "image": "https://www.gamespark.jp/imgs/ogp_f/1221983.png",
-        "link": "https://www.gamespark.jp/article/2026/11/21/175145.html",
-        "date": "Sat, 21 Nov 2026 08:00:00 GMT"
+        "summary": "ヘルカイザー亮がサムライに！？『遊戯王 TAG FORCE GX』釣りやVRダンジョン探索と称したRPG風のものなど、ミニゲーム情報公開    Game*Spark",
+        "image": "https://www.gamespark.jp/imgs/ogp_f/1234868.png",
+        "link": "https://www.gamespark.jp/article/2026/12/25/176533.html",
+        "date": "Fri, 25 Dec 2026 10:30:03 GMT"
+    },
+    {
+        "category": "ゲーム・VR",
+        "title": "アドウェイズの連結子会社AWU、VTuber運営の知見を生かしたSteam向けゲームブランドを新設 - Mogura VR",
+        "source": "Mogura VR",
+        "summary": "アドウェイズの連結子会社AWU、VTuber運営の知見を生かしたSteam向けゲームブランドを新設    Mogura VR",
+        "image": "",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9zNHpNTTZhNll4c2JIeHBWSzd6R0JZZERWWnBqOEdHS2Z1VUctS0lfR3NTNVZuQnVKZ2FwWVNPZ0plbEdMcy1pR3E2WHlPYXFlQnNOby15R3dYd2Z2dmhwNHFLbTROTHNFWklzQ2ZvamVINUp4?oc=5",
+        "date": "Mon, 28 Dec 2026 05:08:21 GMT"
     },
     {
         "category": "ゲーム・VR",
         "title": "今週リリースされたVRゲーム情報まとめ（～12/25） - Mogura VR",
         "source": "Mogura VR",
         "summary": "今週リリースされたVRゲーム情報まとめ（～12/25）    Mogura VR",
-        "image": "https://assets.moguravr.com/uploads/2026/12/d94ca2d08144c663ebfe6a578d038a97-kix.pqymisofb5ja.webp",
-        "link": "https://www.moguravr.com/vr-weekly-update-20261225/",
+        "image": "",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rVHhIOGU2S0NiclBPNjZ3aXpWN3NZcHVFUFVwZmtvWGpYX1U1WmNaei1valNUanRhQ0R2Ri05Nnoxbktsa0xSekQ4cWhqY0dmX0pPYk13QzJPTjRVZERRUQ?oc=5",
         "date": "Sat, 26 Dec 2026 06:03:56 GMT"
     },
     {
         "category": "ゲーム・VR",
-        "title": "【Meta Quest】全身を動かしながらパズルをクリアするMRゲーム『Jewels Fit』配信 - Mogura VR",
+        "title": "個人VTuber鮫升コモリ、ASMR付きビジュアルノベル『青春コモリウタ』を発表 - Mogura VR",
         "source": "Mogura VR",
-        "summary": "【Meta Quest】全身を動かしながらパズルをクリアするMRゲーム『Jewels Fit』配信    Mogura VR",
-        "image": "https://assets.moguravr.com/uploads/2026/12/86d034b6f3e96bb3ab0a313788b2a9ec-kix.7u15ql66od0j.webp",
-        "link": "https://www.moguravr.com/yt-studio-jewels-fit-meta-quest-early-access/",
-        "date": "Thu, 24 Dec 2026 04:58:55 GMT"
+        "summary": "個人VTuber鮫升コモリ、ASMR付きビジュアルノベル『青春コモリウタ』を発表    Mogura VR",
+        "image": "",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9wbGRDQ281UjhDTXBaYlM5NURoNVNzZXFCVGluWUZsdHYtdUw4ZF9RMmhSQ3YzYzU4LTN3R2VKSFdKY2hUZDBRLUZjMnU1ZTZXQ2tpLUxvMjZlUko1VGxhMlRScmdDbzdmTzhGZXN5YjBYTDVJRU4teVk3cw?oc=5",
+        "date": "Mon, 28 Dec 2026 05:13:21 GMT"
     },
     {
         "category": "ガジェット",
-        "title": "格安ガジェットはあなどれない（特にライト系）――ITmedia Mobileの2026年7月を振り返る - Yahoo!ニュース",
+        "title": "自分史上最薄の財布など。ガジェット好きに刺さる機能的アイテム3選 - Gizmodo",
+        "source": "Gizmodo",
+        "summary": "自分史上最薄の財布など。ガジェット好きに刺さる機能的アイテム3選    Gizmodo",
+        "image": "https://media.loom-app.com/loom/2026/12/26/396ca1b7-e648-4751-acc9-67a70f29705c/original.jpg?w=1200&h=630",
+        "link": "https://www.gizmodo.jp/article/2612-bitplay-gizmart-gadget-gear-cd1/",
+        "date": "Mon, 28 Dec 2026 07:00:00 GMT"
+    },
+    {
+        "category": "ガジェット",
+        "title": "格安ガジェットはあなどれない（特にライト系）――2026年7月を振り返る：Mobile Monthly Top10 - ITmedia Mobile - ITmedia",
+        "source": "ITmedia",
+        "summary": "格安ガジェットはあなどれない（特にライト系）――2026年7月を振り返る：Mobile Monthly Top10 - ITmedia Mobile    ITmedia",
+        "image": "https://image.itmedia.co.jp/mobile/articles/2612/27/cover_news014.jpg",
+        "link": "https://www.itmedia.co.jp/mobile/articles/2612/27/news014.html",
+        "date": "Sun, 27 Dec 2026 10:00:00 GMT"
+    },
+    {
+        "category": "ガジェット",
+        "title": "モバイルライターが選ぶ私的ベストバイ2026 夢を見せてもらったガジェット3選＋α - Yahoo!ニュース",
         "source": "Yahoo!ニュース",
-        "summary": "格安ガジェットはあなどれない（特にライト系）――ITmedia Mobileの2026年7月を振り返る    Yahoo!ニュース",
-        "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261227-00000012-zdn_m-000-1-view.jpg?exp=10800",
-        "link": "https://news.yahoo.co.jp/articles/cde1daece8374b39677b8c67ae88637ed8557d66",
-        "date": "Sun, 27 Dec 2026 10:15:15 GMT"
+        "summary": "モバイルライターが選ぶ私的ベストバイ2026 夢を見せてもらったガジェット3選＋α    Yahoo!ニュース",
+        "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBSbVhFRUFSS290SHdMSXZxeGhJTzlIZEtJaEJsWXJxVjhvMWdlYmw4UGdqWDJEWVd6YW1CZnlKd0VzOTFzM2tDTndDbXI5RU5faGstMWxZYkRWLVJMaGFZa1NFV2hxU2tfNG1KUGhQRURULUQ2c2dBcUJoNk1HbTA?oc=5",
+        "date": "Mon, 28 Dec 2026 21:40:24 GMT"
+    },
+    {
+        "category": "ガジェット",
+        "title": "欧米で日本の「MDプレーヤー」が大人気になっている驚きの理由…90年代の懐かしガジェットが今“最先端”として再評価 - 現代ビジネス",
+        "source": "現代ビジネス",
+        "summary": "欧米で日本の「MDプレーヤー」が大人気になっている驚きの理由…90年代の懐かしガジェットが今“最先端”として再評価    現代ビジネス",
+        "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9KSXFDcUxSMmdlaFFvYk9jRHQ5RHVGWEV1MDhpTWFrMHZ4Q2ExcS1lRk1ZVlppdXJzR0F0TnFiUXR6MDNYQ190b0tJc2hackk?oc=5",
+        "date": "Sat, 26 Dec 2026 20:07:35 GMT"
+    },
+    {
+        "category": "ガジェット",
+        "title": "【株式会社CIO】「Amazon スマイルセール」対象製品発表！最新スマホやPCに最適な充電ガジェットが最大55%OFF！ - ASCII.jp",
+        "source": "ASCII.jp",
+        "summary": "【株式会社CIO】「Amazon スマイルセール」対象製品発表！最新スマホやPCに最適な充電ガジェットが最大55%OFF！    ASCII.jp",
+        "image": "https://ascii.jp/img/2019/05/13/1510511/xl/5e76a3dd2752b473.jpg?20200122",
+        "link": "https://ascii.jp/elem/000/004/464/4464834/",
+        "date": "Mon, 28 Dec 2026 02:57:31 GMT"
     },
     {
         "category": "ガジェット",
         "title": "Peak Design、薄型65W充電器などデジタルガジェット4製品を発売 - エルミタージュ秋葉原",
         "source": "エルミタージュ秋葉原",
         "summary": "Peak Design、薄型65W充電器などデジタルガジェット4製品を発売    エルミタージュ秋葉原",
-        "image": "https://www.gdm.or.jp/wp-content/uploads/2026/12/27/M-CB-1A1M-BK-1_001.jpg",
-        "link": "https://www.gdm.or.jp/pressrelease/2026/1227/666971",
+        "image": "",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5VRUZxTkE5b012TEphWHNDNW5LOXR1S253blNYT1NmclBmWDVaWk9nbDBqSGFkM1N1UHB1YWtwbGdVMk05T2k3cU5fdUlXZU1HUk9MMmsyc0RMOFNDd2Izbg?oc=5",
         "date": "Sun, 27 Dec 2026 07:22:00 GMT"
     },
     {
@@ -382,144 +418,99 @@
         "title": "〈最新AIガジェット10選〉AIグラスからAI調理器まで――あなたの2027年を大きく変える優れモノを厳選 - 東洋経済オンライン",
         "source": "東洋経済オンライン",
         "summary": "〈最新AIガジェット10選〉AIグラスからAI調理器まで――あなたの2027年を大きく変える優れモノを厳選    東洋経済オンライン",
-        "image": "https://tk.ismcdn.jp/mwimgs/b/8/1200xm/img_b8bd05c3a674600e394bca483ef9cc4d316370.jpg",
-        "link": "https://toyokeizai.net/articles/-/968436?display=b",
+        "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1TdzRIOFBzbHlxSi12czRGTnBrU2FpQUNIdExtVlpiQ09pN0tCM3AxaDBpSzJKWDYwSnc1UWpvNURNU2pZRktqNTMxMWN0Tl9FQ2VlNTFZN3ZuanJsWldn?oc=5",
         "date": "Sat, 26 Dec 2026 20:30:00 GMT"
     },
     {
         "category": "ガジェット",
-        "title": "武者良太が選ぶ2026年ベストバイガジェット4選　XRグラスで「VRChat」を試したり、ニュースアプリを自作したり：武者良太の我武者羅ガジェット道（1/3 ページ） - ITmedia PC USER - ITmedia",
-        "source": "ITmedia",
-        "summary": "武者良太が選ぶ2026年ベストバイガジェット4選　XRグラスで「VRChat」を試したり、ニュースアプリを自作したり：武者良太の我武者羅ガジェット道（1/3 ページ） - ITmedia PC USER    ITmedia",
-        "image": "https://image.itmedia.co.jp/pcuser/articles/2612/25/cover_news097.jpg",
-        "link": "https://www.itmedia.co.jp/pcuser/articles/2612/25/news097.html",
-        "date": "Fri, 25 Dec 2026 10:00:00 GMT"
-    },
-    {
-        "category": "ガジェット",
-        "title": "欧米で日本の「MDプレーヤー」が大人気になっている驚きの理由…90年代の懐かしガジェットが今“最先端”として再評価 - 現代ビジネス",
-        "source": "現代ビジネス",
-        "summary": "欧米で日本の「MDプレーヤー」が大人気になっている驚きの理由…90年代の懐かしガジェットが今“最先端”として再評価    現代ビジネス",
-        "image": "https://cdn.kds.ltd/gendai/iygw9m59728905stky17uru3/_/c_fill,g_faces,w_1200,h_630",
-        "link": "https://gendai.media/articles/-/174139",
-        "date": "Sat, 26 Dec 2026 20:07:35 GMT"
-    },
-    {
-        "category": "ガジェット",
-        "title": "2026年「ヒットモノ大賞」の注目ガジェット4選！ 巻取りケーブル内蔵のAnkerバッテリーほか“欲張りニーズ”を満たす実力派 - ｄメニューニュース",
+        "title": "「旅行中の動画視聴にも」3COINSで660円の“スマホスタンド付きガジェットポーチ”で移動時間も快適に - ｄメニューニュース",
         "source": "ｄメニューニュース",
-        "summary": "2026年「ヒットモノ大賞」の注目ガジェット4選！ 巻取りケーブル内蔵のAnkerバッテリーほか“欲張りニーズ”を満たす実力派    ｄメニューニュース",
-        "image": "https://img.topics.smt.news.goo.ne.jp/picture/monomax/m_monomax-378148.jpg",
-        "link": "https://topics.smt.docomo.ne.jp/article/monomax/trend/monomax-378148?fm=latestnews",
-        "date": "Sun, 27 Dec 2026 11:00:00 GMT"
+        "summary": "「旅行中の動画視聴にも」3COINSで660円の“スマホスタンド付きガジェットポーチ”で移動時間も快適に    ｄメニューニュース",
+        "image": "https://img.topics.smt.news.goo.ne.jp/picture/favlog/m_favlog-4171335.jpg",
+        "link": "https://topics.smt.docomo.ne.jp/article/favlog/trend/favlog-4171335?utm_source=dnews&utm_medium=article&utm_campaign=contentsmatch1",
+        "date": "Mon, 28 Dec 2026 11:10:00 GMT"
     },
     {
         "category": "ガジェット",
-        "title": "便利な「ガジェット系」は気の利いたデザインで差をつけて【スモールレザーグッズ】 - Oggi.jp",
-        "source": "Oggi.jp",
-        "summary": "便利な「ガジェット系」は気の利いたデザインで差をつけて【スモールレザーグッズ】    Oggi.jp",
-        "image": "https://oggi.jp/wp-content/uploads/2026/12/gadget-1.jpg",
-        "link": "https://oggi.jp/8007203",
-        "date": "Sun, 27 Dec 2026 21:33:57 GMT"
-    },
-    {
-        "category": "ガジェット",
-        "title": "2026年のお気に入りガジェット － 4年ぶりのスマホ更新から毎日使い倒す相棒まで (natsuki) - ウインタブ",
+        "title": "2026年、「お気に入りのガジェット」と「強烈に印象に残ったガジェット」 - ウインタブ",
         "source": "ウインタブ",
-        "summary": "2026年のお気に入りガジェット － 4年ぶりのスマホ更新から毎日使い倒す相棒まで (natsuki)    ウインタブ",
-        "image": "https://i0.wp.com/win-tab.net/wp-content/uploads/2026/12/My-favorit-gadget_2026_00_title.jpg",
-        "link": "https://win-tab.net/opinion/favorite-gadget-2026-natsuki-2612262/",
-        "date": "Sat, 26 Dec 2026 12:48:22 GMT"
+        "summary": "2026年、「お気に入りのガジェット」と「強烈に印象に残ったガジェット」    ウインタブ",
+        "image": "https://i0.wp.com/win-tab.net/wp-content/uploads/2026/12/impressive-gadget-2026b.jpg",
+        "link": "https://win-tab.net/opinion/impressive-gadget-2026-2612282/",
+        "date": "Mon, 28 Dec 2026 14:51:16 GMT"
     },
     {
         "category": "ガジェット",
-        "title": "ヘルメットが壁掛けできる！ グローブ用フックも付いたガジェットスタンドが便利すぎ - ベストカーWeb",
-        "source": "ベストカーWeb",
-        "summary": "ヘルメットが壁掛けできる！ グローブ用フックも付いたガジェットスタンドが便利すぎ    ベストカーWeb",
-        "image": "https://img.bestcarweb.jp/wp-content/uploads/2026/12/20004758/99ef689d0df1458553b998faf516ffde.jpg?v=1797695278",
-        "link": "https://bestcarweb.jp/news/1701521",
-        "date": "Fri, 25 Dec 2026 10:00:00 GMT"
-    },
-    {
-        "category": "ガジェット",
-        "title": "今年も「UGREEN 年末感謝祭」が開催中。福袋、抽選会、セールとお得が満載！ - ライフハッカー",
-        "source": "ライフハッカー",
-        "summary": "今年も「UGREEN 年末感謝祭」が開催中。福袋、抽選会、セールとお得が満載！    ライフハッカー",
-        "image": "https://media.loom-app.com/loom/2026/12/23/31868909-fe85-463b-9ba7-87b00037be3f/original.png?w=1200&h=630&f=jpg",
-        "link": "https://www.lifehacker.jp/article/2612-ugreen-year-end-thanksgiving-2026/",
-        "date": "Fri, 25 Dec 2026 02:00:00 GMT"
+        "title": "【株式会社CIO】「Amazon スマイルセール」のCIO Mate対象商品を発表！人気のガジェットが最大48％OFF！ - 愛媛新聞",
+        "source": "愛媛新聞",
+        "summary": "【株式会社CIO】「Amazon スマイルセール」のCIO Mate対象商品を発表！人気のガジェットが最大48％OFF！    愛媛新聞",
+        "image": "https://www.ehime-np.co.jp/media/images/news/20261228/img6df6b32269571563.jpeg",
+        "link": "https://www.ehime-np.co.jp/article/prtimes117348",
+        "date": "Mon, 28 Dec 2026 03:18:36 GMT"
     },
     {
         "category": "Apple",
-        "title": "アップルが「2027年初売り」に本気。iPhoneやAirPodsが対象、異例の日本限定「AirTagケース」も販売 - Yahoo!ニュース",
+        "title": "iPhoneを買うならApple初売り？Amazon？ 限定AirTagの分も足して比べてみた（カーミー） - エキスパート - Yahoo!ニュース",
         "source": "Yahoo!ニュース",
-        "summary": "アップルが「2027年初売り」に本気。iPhoneやAirPodsが対象、異例の日本限定「AirTagケース」も販売    Yahoo!ニュース Appleが日本のお正月を祝う初売りを開催、店舗ではユニークな体験も    Apple Appleの初売り、iPhoneは待つべき？ 最大1万6千円分のカードと、もらえない買い方（カーミー） - エキスパート    Yahoo!ニュース",
-        "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261227-00000001-binsiderl-000-1-view.jpg?exp=10800",
-        "link": "https://news.yahoo.co.jp/articles/2f1423685aa9fd5c8f183d49ce88417ed39eab87",
-        "date": "Sat, 26 Dec 2026 21:00:03 GMT"
+        "summary": "iPhoneを買うならApple初売り？Amazon？ 限定AirTagの分も足して比べてみた（カーミー） - エキスパート    Yahoo!ニュース iPhoneやMacがお買い得！Appleの「初売り」2027年1月2日より開催    GAME Watch Amazon初売りは1月3日9時から、ポイントアップはiPhoneなどApple製品が対象外｜Apple初売りのギフトカードと比べて選ぶ    セレクトラ",
+        "image": "https://newsatcl-pctr.c.yimg.jp/t/iwiz-yn/creators/kamix/02797658/title-1798460308709.jpeg?exp=10800",
+        "link": "https://news.yahoo.co.jp/expert/articles/d1bee8edf19f545d7207fd1b7827cc035e2b1e11",
+        "date": "Mon, 28 Dec 2026 21:31:05 GMT"
     },
     {
         "category": "Apple",
-        "title": "iPhone15や16 Plusなど3モデル販売中〜iPhone整備済製品【12/27】 - iPhone Mania - iPhone Mania",
+        "title": "iPhone20 Proは片手で持ちにくくなる？電池増と幅広化を18 Proと比較 - iPhone Mania - iPhone Mania",
         "source": "iPhone Mania",
-        "summary": "iPhone15や16 Plusなど3モデル販売中〜iPhone整備済製品【12/27】 - iPhone Mania    iPhone Mania",
-        "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/27/iphone-refurb-1227.jpg",
-        "link": "https://iphone-mania.jp/sale-611033/",
-        "date": "Sun, 27 Dec 2026 07:20:10 GMT"
+        "summary": "iPhone20 Proは片手で持ちにくくなる？電池増と幅広化を18 Proと比較 - iPhone Mania    iPhone Mania",
+        "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5uVm1SMC1aRWN5MzRXazQ5RG5yYkpHMGRuci1yRnhzY0dNY2JLRm5HZHBmbzVkQ2NZaThoWUJrU3BGQ3Y4aFptREZvZVJ3UdIBU0FVX3lxTE9VdTRLZlVIS1l6c21tcFVNb2prT3pSejQwX1VwUVBSU1N3MjM1S3UyMTNZdzEzRmpNUUt4SXlsU3N2WVFPVjdPWEFFSXVnY2J5T1BR?oc=5",
+        "date": "Mon, 28 Dec 2026 01:12:45 GMT"
     },
     {
         "category": "Apple",
-        "title": "折りたたみ「iPhone Duo」と「Galaxy Z Fold8」を徹底比較　UI、ヒンジ、カメラの決定的な違いとは？（1/3 ページ） - ITmedia Mobile - ITmedia",
-        "source": "ITmedia",
-        "summary": "折りたたみ「iPhone Duo」と「Galaxy Z Fold8」を徹底比較　UI、ヒンジ、カメラの決定的な違いとは？（1/3 ページ） - ITmedia Mobile    ITmedia",
-        "image": "https://image.itmedia.co.jp/mobile/articles/2612/27/cover_news005.jpg",
-        "link": "https://www.itmedia.co.jp/mobile/spv/2612/27/news005.html",
-        "date": "Sun, 27 Dec 2026 01:00:00 GMT"
+        "title": "アップルがiPhone Duo利用者に警告「内側ディスプレイに保護フィルムを貼るな」 - Forbes JAPAN",
+        "source": "Forbes JAPAN",
+        "summary": "アップルがiPhone Duo利用者に警告「内側ディスプレイに保護フィルムを貼るな」    Forbes JAPAN",
+        "image": "https://images.forbesjapan.com/media/article/110129/images/main_image_d9150934e65200a63b4d13280feb9517dec91cd6.jpg",
+        "link": "https://forbesjapan.com/articles/detail/110129",
+        "date": "Mon, 28 Dec 2026 06:00:00 GMT"
     },
     {
         "category": "Apple",
-        "title": "【2026年ヒットモノ大賞】開けばiPad mini級！折りたたみ「iPhone Duo」36万円超でも争奪戦になった理由をプロが分析 - Yahoo!ニュース",
+        "title": "ベストバイはiPhone Duo、一番のおすすめはiPad mini。2026年のAppleを振り返る（GetNavi web） - Yahoo!ニュース",
         "source": "Yahoo!ニュース",
-        "summary": "【2026年ヒットモノ大賞】開けばiPad mini級！折りたたみ「iPhone Duo」36万円超でも争奪戦になった理由をプロが分析    Yahoo!ニュース",
-        "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261226-00010007-monomax-000-1-view.jpg?exp=10800",
-        "link": "https://news.yahoo.co.jp/articles/2ab9e0451ff0c1d1fd11dca812ae28fcb4e2eda5?page=2",
-        "date": "Sat, 26 Dec 2026 11:00:10 GMT"
+        "summary": "ベストバイはiPhone Duo、一番のおすすめはiPad mini。2026年のAppleを振り返る（GetNavi web）    Yahoo!ニュース",
+        "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261228-01127530-getnavi-000-1-view.jpg?exp=10800",
+        "link": "https://news.yahoo.co.jp/articles/c40bf6ca1bae175b79acdaf669e2ad2392141b5f",
+        "date": "Mon, 28 Dec 2026 09:00:16 GMT"
     },
     {
         "category": "Apple",
-        "title": "【レビュー】Ringke iPhone Duoクリアケースが現時点での決定版 - iPhone Mania - iPhone Mania",
-        "source": "iPhone Mania",
-        "summary": "【レビュー】Ringke iPhone Duoクリアケースが現時点での決定版 - iPhone Mania    iPhone Mania",
-        "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/27/Ringke-iPhone-Duo-case_1_1200.jpg",
-        "link": "https://iphone-mania.jp/goods-610658/",
-        "date": "Sun, 27 Dec 2026 01:00:00 GMT"
+        "title": "【特集】もう「折りたためないiPhone」には戻れない。「iPhone Duo」長期使用レビュー【年末特集】 - GAME Watch",
+        "source": "GAME Watch",
+        "summary": "【特集】もう「折りたためないiPhone」には戻れない。「iPhone Duo」長期使用レビュー【年末特集】    GAME Watch",
+        "image": "https://game.watch.impress.co.jp/img/gmw/list/2166/635/1.jpeg",
+        "link": "https://game.watch.impress.co.jp/docs/feature/2166635.html",
+        "date": "Mon, 28 Dec 2026 15:00:00 GMT"
     },
     {
         "category": "Apple",
-        "title": "iPhone Airが21% OFF。Amazonタイムセール【今日みつけたお買い得品】 - AV Watch",
-        "source": "AV Watch",
-        "summary": "iPhone Airが21% OFF。Amazonタイムセール【今日みつけたお買い得品】    AV Watch",
-        "image": "https://av.watch.impress.co.jp/img/avw/list/2168/124/WS000145.jpg",
-        "link": "https://av.watch.impress.co.jp/docs/news/todayssales/2168124.html",
-        "date": "Fri, 25 Dec 2026 08:30:00 GMT"
-    },
-    {
-        "category": "Apple",
-        "title": "Amazonセール：iPhone Air 256GBが21％オフの14万9800円、3色が対象（テクノエッジ） - Yahoo!ニュース",
+        "title": "Appleの返品、年末年始は1月20日まで。iPhoneを分割で買った人は14日のまま？（カーミー） - エキスパート - Yahoo!ニュース",
         "source": "Yahoo!ニュース",
-        "summary": "Amazonセール：iPhone Air 256GBが21％オフの14万9800円、3色が対象（テクノエッジ）    Yahoo!ニュース",
-        "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261225-00000005-technoed-000-1-view.jpg?exp=10800",
-        "link": "https://news.yahoo.co.jp/articles/fa2450fa75658570e49074e8759d0423645fc236",
-        "date": "Fri, 25 Dec 2026 00:20:27 GMT"
+        "summary": "Appleの返品、年末年始は1月20日まで。iPhoneを分割で買った人は14日のまま？（カーミー） - エキスパート    Yahoo!ニュース",
+        "image": "https://newsatcl-pctr.c.yimg.jp/t/iwiz-yn/creators/kamix/02796035/title-1798267134092.jpeg?exp=10800",
+        "link": "https://news.yahoo.co.jp/expert/articles/6458e96c15873ffba72d84df7d8a74ec49107595",
+        "date": "Mon, 28 Dec 2026 21:41:08 GMT"
     },
     {
         "category": "Apple",
-        "title": "うわさ好きならわかるダミーモデルクイズ：iPhone 18・iPhone 18e・iPhone Air 2、どれがどれでしょう？ - Gizmodo",
-        "source": "Gizmodo",
-        "summary": "うわさ好きならわかるダミーモデルクイズ：iPhone 18・iPhone 18e・iPhone Air 2、どれがどれでしょう？    Gizmodo",
-        "image": "https://media.loom-app.com/loom/2026/12/25/86bbf0d4-3431-47fd-9ca6-f9e7282725ab/original.jpg?w=1200&h=630",
-        "link": "https://www.gizmodo.jp/article/2612-iphone-18-dummy-models-quiz/",
-        "date": "Sat, 26 Dec 2026 23:00:00 GMT"
+        "title": "正月休みに腰を据えて楽しみたいiPhone新作ゲーム3選 - au Webポータル",
+        "source": "au Webポータル",
+        "summary": "正月休みに腰を据えて楽しみたいiPhone新作ゲーム3選    au Webポータル",
+        "image": "https://portal.auone.jp/media/thumbnails/2026/12/28/https___www_goodspress_jp_columns_759429__w1280.webp",
+        "link": "https://article.auone.jp/9595334c-6548-4b14-8e42-2f9aa2e4ddf0",
+        "date": "Mon, 28 Dec 2026 21:00:32 GMT"
     },
     {
         "category": "Apple",
@@ -532,102 +523,39 @@
     },
     {
         "category": "Apple",
-        "title": "アップルの次期iPhone 18は外観を大幅変更、カメラの出っ張りがなくなる可能性 - Forbes JAPAN",
-        "source": "Forbes JAPAN",
-        "summary": "アップルの次期iPhone 18は外観を大幅変更、カメラの出っ張りがなくなる可能性    Forbes JAPAN",
-        "image": "https://images.forbesjapan.com/media/article/110008/images/main_image_894e2dc12e1c916bdfabe84228e6773d2e004bd4.jpg",
-        "link": "https://forbesjapan.com/articles/detail/110008",
-        "date": "Fri, 25 Dec 2026 06:30:00 GMT"
-    },
-    {
-        "category": "ガジェット：オーディオ",
-        "title": "今年は自転車に「青切符」導入 自転車に骨伝導イヤホンって結局どうなの？ 試して考えてみる（BCN） - Yahoo!ニュース",
-        "source": "Yahoo!ニュース",
-        "summary": "今年は自転車に「青切符」導入 自転車に骨伝導イヤホンって結局どうなの？ 試して考えてみる（BCN）    Yahoo!ニュース",
-        "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261228-00689940-bcn-000-5-view.jpg?exp=10800",
-        "link": "https://news.yahoo.co.jp/articles/4171d5f74241b011a5a7b5452f917e7321f5b7cb",
-        "date": "Sun, 27 Dec 2026 21:21:44 GMT"
-    },
-    {
-        "category": "ガジェット：オーディオ",
-        "title": "AVIOT、「ウルトラマン×グリッドマン ユニバース」コラボイヤホン。防衛隊衣装ヒロイン7名の完全新録ボイス140種以上を搭載 - PHILE WEB",
-        "source": "PHILE WEB",
-        "summary": "AVIOT、「ウルトラマン×グリッドマン ユニバース」コラボイヤホン。防衛隊衣装ヒロイン7名の完全新録ボイス140種以上を搭載    PHILE WEB",
-        "image": "https://www.phileweb.com/news/ogp/d-av/666/db453edf278126f2785bb7279ff3cc9b.jpg",
-        "link": "https://www.phileweb.com/news/d-av/202612/23/66687.html",
-        "date": "Wed, 23 Dec 2026 04:47:33 GMT"
-    },
-    {
-        "category": "ガジェット：オーディオ",
-        "title": "中国でカンニング巧妙化、「米粒大」イヤホンや検索可能なスマートグラス…当局もＡＩ監視カメラなどで対策 - 読売新聞",
-        "source": "読売新聞",
-        "summary": "中国でカンニング巧妙化、「米粒大」イヤホンや検索可能なスマートグラス…当局もＡＩ監視カメラなどで対策    読売新聞",
-        "image": "https://www.yomiuri.co.jp/media/2026/12/20261227-GYT1I00162-1.jpg?type=ogp",
-        "link": "https://www.yomiuri.co.jp/world/20261227-GYT1T00131/",
-        "date": "Sun, 27 Dec 2026 11:46:00 GMT"
-    },
-    {
-        "category": "ガジェット：オーディオ",
-        "title": "【HiVi冬のベストバイ2026】ヘッドホン部門2（5万円以上10万円未満［税込5万5,000円以上11万円未満］） - Stereo Sound",
-        "source": "Stereo Sound",
-        "summary": "【HiVi冬のベストバイ2026】ヘッドホン部門2（5万円以上10万円未満［税込5万5,000円以上11万円未満］）    Stereo Sound",
-        "image": "https://d1uzk9o9cg136f.cloudfront.net/f/16783366/rc/2026/12/15/e50b7ef544c193f0313745fc175cda100b973064.jpg",
-        "link": "https://online.stereosound.co.jp/hivi/17882693",
-        "date": "Fri, 25 Dec 2026 05:07:44 GMT"
-    },
-    {
-        "category": "ガジェット：オーディオ",
-        "title": "通勤電車の騒音をシャットアウト。Ankerのイヤホンが25％オフ - ライフハッカー",
-        "source": "ライフハッカー",
-        "summary": "通勤電車の騒音をシャットアウト。Ankerのイヤホンが25％オフ    ライフハッカー",
-        "image": "https://media.loom-app.com/loom/2026/12/27/f1d73567-8a36-4404-9ba7-85b2a2325763/original.jpg?w=1200&h=630&f=jpg",
-        "link": "https://www.lifehacker.jp/article/2612-amazon-anker-soundcore-p42i/",
-        "date": "Sun, 27 Dec 2026 05:00:00 GMT"
-    },
-    {
-        "category": "ガジェット：オーディオ",
-        "title": "【本音レビュー】Anker Sleep Earbuds 4｜普段からイヤホンを山ほど試す私が「寝ホン」で横向き寝してわかった真実 - note",
-        "source": "note",
-        "summary": "【本音レビュー】Anker Sleep Earbuds 4｜普段からイヤホンを山ほど試す私が「寝ホン」で横向き寝してわかった真実    note",
-        "image": "https://assets.st-note.com/production/uploads/images/356445915/rectangle_large_type_2_f8f6f99dad5b72a0f30501b313bbd8c2.png?fit=bounds&quality=85&width=1280",
-        "link": "https://note.com/ddz_note/n/ne2e24c8b6f35",
-        "date": "Sun, 27 Dec 2026 02:06:59 GMT"
-    },
-    {
-        "category": "ガジェット：オーディオ",
-        "title": "【Amazonタイムセール】ソニーの完全ワイヤレスイヤホン「WF-1000XM5」が17％オフ - エルミタージュ秋葉原",
+        "title": "【Amazonタイムセール】史上最薄モデル「iPhone Air」の256GBが21％オフ - エルミタージュ秋葉原",
         "source": "エルミタージュ秋葉原",
-        "summary": "【Amazonタイムセール】ソニーの完全ワイヤレスイヤホン「WF-1000XM5」が17％オフ    エルミタージュ秋葉原",
-        "image": "https://www.gdm.or.jp/wp-content/uploads/2026/12/25/wf_1000xm5_01.jpg",
-        "link": "https://www.gdm.or.jp/pressrelease/2026/1225/666735",
-        "date": "Fri, 25 Dec 2026 09:23:23 GMT"
+        "summary": "【Amazonタイムセール】史上最薄モデル「iPhone Air」の256GBが21％オフ    エルミタージュ秋葉原",
+        "image": "https://www.gdm.or.jp/wp-content/uploads/2026/12/28/iphone_air_01.jpg",
+        "link": "https://www.gdm.or.jp/pressrelease/2026/1228/667149",
+        "date": "Mon, 28 Dec 2026 06:56:00 GMT"
     },
     {
-        "category": "ガジェット：オーディオ",
-        "title": "2.2万円のイヤホン「Anker Liberty Buds 2」レビュー：小さく軽く、ノイキャンは普段使いに十分 - Business Insider Japan",
-        "source": "Business Insider Japan",
-        "summary": "2.2万円のイヤホン「Anker Liberty Buds 2」レビュー：小さく軽く、ノイキャンは普段使いに十分    Business Insider Japan",
-        "image": "https://media.loom-app.com/loom/2026/12/23/9985d8ef-7582-41f6-bbc0-7568e54d4129/original.jpg?w=1200&h=630",
-        "link": "https://www.businessinsider.jp/article/2612-anker-liberty-buds-2-review/",
-        "date": "Fri, 25 Dec 2026 08:15:00 GMT"
+        "category": "Apple",
+        "title": "8年前のiPhoneはそろそろ限界？ 銀行アプリのサポート終了が相次ぐ今､年末年始のセールで買い替えたい - Infoseek",
+        "source": "Infoseek",
+        "summary": "8年前のiPhoneはそろそろ限界？ 銀行アプリのサポート終了が相次ぐ今､年末年始のセールで買い替えたい    Infoseek",
+        "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1LYy13WFVXTFZORlowRzdzeS1jX3RVbHpDMU1tRVlOT2V6RWdRQUY1U0J0M1VLUS1lSW85dWV6OHU3VXRxOFREaVU5UTBaVmxaanM3YmNkWDBOMlh4bGRJWUxLUkdMVFhxR0hWM3dLN1M?oc=5",
+        "date": "Sun, 27 Dec 2026 23:05:00 GMT"
     },
     {
-        "category": "ガジェット：オーディオ",
-        "title": "Nakamichiのイヤホン・ヘッドセットがAmazonでセール ENCノイズリダクション通話対応の片耳ヘッドセット「N3」は3580円 - INTERNET Watch",
-        "source": "INTERNET Watch",
-        "summary": "Nakamichiのイヤホン・ヘッドセットがAmazonでセール ENCノイズリダクション通話対応の片耳ヘッドセット「N3」は3580円    INTERNET Watch",
-        "image": "https://internet.watch.impress.co.jp/img/iw/list/2167/144/i-261223-Nakamichi_1222.jpg",
-        "link": "https://internet.watch.impress.co.jp/docs/shopping/2167144.html",
-        "date": "Wed, 23 Dec 2026 02:30:00 GMT"
+        "category": "ガジェット：PC周辺機器",
+        "title": "【Amazonタイムセール】44K DPIの両利き対応マウス、ロジクールG「PRO 2 LIGHTSPEED」が30％オフ - エルミタージュ秋葉原",
+        "source": "エルミタージュ秋葉原",
+        "summary": "【Amazonタイムセール】44K DPIの両利き対応マウス、ロジクールG「PRO 2 LIGHTSPEED」が30％オフ    エルミタージュ秋葉原",
+        "image": "https://www.gdm.or.jp/wp-content/uploads/2026/12/01/PRO_2_LIGHTSPEED_001.jpg",
+        "link": "https://www.gdm.or.jp/pressrelease/2026/1228/667192",
+        "date": "Mon, 28 Dec 2026 09:54:00 GMT"
     },
     {
-        "category": "ガジェット：オーディオ",
-        "title": "【3COINS】2750円の「ANCワイヤレスイヤホンカナルタイプ」　騒音低減や遅延抑制モードを搭載 - ITmedia Mobile - ITmedia",
-        "source": "ITmedia",
-        "summary": "【3COINS】2750円の「ANCワイヤレスイヤホンカナルタイプ」　騒音低減や遅延抑制モードを搭載 - ITmedia Mobile    ITmedia",
-        "image": "https://image.itmedia.co.jp/mobile/articles/2612/26/l_asa_100item_01.jpg",
-        "link": "https://www.itmedia.co.jp/mobile/amp/2612/26/news006.html",
-        "date": "Sat, 26 Dec 2026 01:00:00 GMT"
+        "category": "ガジェット：PC周辺機器",
+        "title": "圧倒的なコスパ力！ HyperXのフルサイズゲーミングキーボードが20％オフの3980円 - ASCII.jp",
+        "source": "ASCII.jp",
+        "summary": "圧倒的なコスパ力！ HyperXのフルサイズゲーミングキーボードが20％オフの3980円    ASCII.jp",
+        "image": "https://ascii.jp/img/2026/12/28/4572348/xl/0c22be93b66dcc74.jpg?20200122",
+        "link": "https://ascii.jp/elem/000/004/464/4464900/",
+        "date": "Mon, 28 Dec 2026 10:45:00 GMT"
     },
     {
         "category": "ガジェット：PC周辺機器",
@@ -640,12 +568,30 @@
     },
     {
         "category": "ガジェット：PC周辺機器",
-        "title": "エリート 自宅でトレーナーを試せる「おうちでRIDE」モニターキャンペーンを実施 - 募集期間は2027年1月4日まで - シクロワイアード",
-        "source": "シクロワイアード",
-        "summary": "エリート 自宅でトレーナーを試せる「おうちでRIDE」モニターキャンペーンを実施 - 募集期間は2027年1月4日まで    シクロワイアード",
-        "image": "",
-        "link": "https://www.cyclowired.jp/news/node/394213",
-        "date": "Sun, 27 Dec 2026 09:38:00 GMT"
+        "title": "初めてPCモニター使ってみたら「なぜもっと早く買わなかったのか」と自分の愚かさを思い知らされた… - ROOMIE（ルーミー）",
+        "source": "ROOMIE（ルーミー）",
+        "summary": "初めてPCモニター使ってみたら「なぜもっと早く買わなかったのか」と自分の愚かさを思い知らされた…    ROOMIE（ルーミー）",
+        "image": "https://media.loom-app.com/roomie/dist/images/2026/12/RM_amazon-monitor_S_1202-scaled.jpg?w=1200",
+        "link": "https://www.roomie.jp/2026/12/1936889/",
+        "date": "Fri, 25 Dec 2026 09:45:50 GMT"
+    },
+    {
+        "category": "ガジェット：PC周辺機器",
+        "title": "サムスン、世界初の1100Hz有機ELパネルを披露へ ゲーミングモニター向け - CNET Japan",
+        "source": "CNET Japan",
+        "summary": "サムスン、世界初の1100Hz有機ELパネルを披露へ ゲーミングモニター向け    CNET Japan",
+        "image": "https://japan.cnet.com/storage/2026/12/28/cc9eb1947976bc950de636261f80578a/large.jpg",
+        "link": "https://japan.cnet.com/article/35257090/",
+        "date": "Mon, 28 Dec 2026 09:33:00 GMT"
+    },
+    {
+        "category": "ガジェット：PC周辺機器",
+        "title": "秋田大学附属病院で医療事故 心電図モニターのアラーム鳴るも適切な対応せず入院患者死亡（秋田朝日放送） - Yahoo!ニュース",
+        "source": "Yahoo!ニュース",
+        "summary": "秋田大学附属病院で医療事故 心電図モニターのアラーム鳴るも適切な対応せず入院患者死亡（秋田朝日放送）    Yahoo!ニュース",
+        "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800",
+        "link": "https://news.yahoo.co.jp/articles/fb5f7b2bc86e9220e6a7843d9436fdba68c4f5c6",
+        "date": "Mon, 28 Dec 2026 11:49:01 GMT"
     },
     {
         "category": "ガジェット：PC周辺機器",
@@ -658,48 +604,21 @@
     },
     {
         "category": "ガジェット：PC周辺機器",
-        "title": "炭水化物・カフェイン・メントールのマウスリンス効果を比較 57研究のネットワークメタ解析 - スポーツ栄養Web",
-        "source": "スポーツ栄養Web",
-        "summary": "炭水化物・カフェイン・メントールのマウスリンス効果を比較 57研究のネットワークメタ解析    スポーツ栄養Web",
-        "image": "https://sndj-web.jp/news/images/tn-000794.jpg",
-        "link": "https://sndj-web.jp/news/004300.php",
-        "date": "Sun, 27 Dec 2026 15:04:25 GMT"
+        "title": "マウスコンピューター、全国の店舗で「2027年の初売り」。期間は1月2日～21日 3種の「ゲーミングデバイス福袋」を発売 - INTERNET Watch",
+        "source": "INTERNET Watch",
+        "summary": "マウスコンピューター、全国の店舗で「2027年の初売り」。期間は1月2日～21日 3種の「ゲーミングデバイス福袋」を発売    INTERNET Watch",
+        "image": "https://internet.watch.impress.co.jp/img/iw/list/2168/032/01.png",
+        "link": "https://internet.watch.impress.co.jp/docs/news/2168032.html",
+        "date": "Sun, 27 Dec 2026 23:00:00 GMT"
     },
     {
         "category": "ガジェット：PC周辺機器",
-        "title": "初めてPCモニター使ってみたら「なぜもっと早く買わなかったのか」と自分の愚かさを思い知らされた… - ROOMIE（ルーミー）",
-        "source": "ROOMIE（ルーミー）",
-        "summary": "初めてPCモニター使ってみたら「なぜもっと早く買わなかったのか」と自分の愚かさを思い知らされた…    ROOMIE（ルーミー）",
-        "image": "https://media.loom-app.com/roomie/dist/images/2026/12/RM_amazon-monitor_S_1202-scaled.jpg?w=1200",
-        "link": "https://www.roomie.jp/2026/12/1936889/",
-        "date": "Fri, 25 Dec 2026 09:45:50 GMT"
-    },
-    {
-        "category": "ガジェット：PC周辺機器",
-        "title": "ポケットに入る約24gのワイヤレスマウスがソースネクストから、外出先でのPC作業に便利な超小型モデル（BCN） - Yahoo!ニュース",
-        "source": "Yahoo!ニュース",
-        "summary": "ポケットに入る約24gのワイヤレスマウスがソースネクストから、外出先でのPC作業に便利な超小型モデル（BCN）    Yahoo!ニュース",
-        "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261227-00689970-bcn-000-5-view.jpg?exp=10800",
-        "link": "https://news.yahoo.co.jp/articles/acf341211af0410989faa2160c19991cbca780b7",
-        "date": "Sun, 27 Dec 2026 06:00:00 GMT"
-    },
-    {
-        "category": "ガジェット：PC周辺機器",
-        "title": "マウスコンピューター2027年初売り！ ゲーミングPC特価＆福袋 - ASCII.jp",
-        "source": "ASCII.jp",
-        "summary": "マウスコンピューター2027年初売り！ ゲーミングPC特価＆福袋    ASCII.jp",
-        "image": "https://ascii.jp/img/2026/12/25/4570841/xl/7f18e2be82b1fd73.jpg",
-        "link": "https://ascii.jp/elem/000/004/464/4464263/",
-        "date": "Fri, 25 Dec 2026 02:30:00 GMT"
-    },
-    {
-        "category": "ガジェット：PC周辺機器",
-        "title": "POWER T1 － 質感よさげで4色展開の静音ワイヤレスキーボード＆マウスがAmazonタイムセールで3,830円 (12月31日まで) - ウインタブ",
-        "source": "ウインタブ",
-        "summary": "POWER T1 － 質感よさげで4色展開の静音ワイヤレスキーボード＆マウスがAmazonタイムセールで3,830円 (12月31日まで)    ウインタブ",
-        "image": "https://i0.wp.com/win-tab.net/wp-content/uploads/2026/12/power-t1-2.jpg",
-        "link": "https://win-tab.net/acc/power-t1-2612271/",
-        "date": "Sun, 27 Dec 2026 04:02:04 GMT"
+        "title": "ASRock、CES 2027でZ990マザーボード公開へ 最大520Hzモニターも - BigGo ファイナンス",
+        "source": "BigGo ファイナンス",
+        "summary": "ASRock、CES 2027でZ990マザーボード公開へ 最大520Hzモニターも    BigGo ファイナンス",
+        "image": "https://img.biggo.com/j93JZNTpOlg7CQAzdREpkl8aVRVNXabkFVnutR47gl8/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyLzBiMzAxZGFiLWQwMmEtNDAxMC1hMmFlLWY0ZjdlNjI3NzM1ZV8xNzk4NDU0MDI2X2RlZmF1bHQuanBn.jpg",
+        "link": "https://finance.biggo.jp/news/0b301dab-d02a-4010-a2ae-f4f7e627735e",
+        "date": "Mon, 28 Dec 2026 10:25:00 GMT"
     },
     {
         "category": "ガジェット：PC周辺機器",
@@ -709,24 +628,6 @@
         "image": "https://image.itmedia.co.jp/mobile/articles/2612/24/l_asa_100item_01.jpg",
         "link": "https://www.itmedia.co.jp/mobile/articles/2612/24/news054.html",
         "date": "Thu, 24 Dec 2026 01:00:00 GMT"
-    },
-    {
-        "category": "ガジェット：PC周辺機器",
-        "title": "【第6回】3COINSの「スマホ用サブモニター」をお天気モニターにしてみた〜ESP32を使ってiPhone/Mac無しで表示 - Touch Lab",
-        "source": "Touch Lab",
-        "summary": "【第6回】3COINSの「スマホ用サブモニター」をお天気モニターにしてみた〜ESP32を使ってiPhone/Mac無しで表示    Touch Lab",
-        "image": "https://touchlab.jp/wp-content/uploads/2026/12/3coins_weather_monitor_eyecatch.jpg",
-        "link": "https://touchlab.jp/2026/12/3coins-sub-monitor-weather/",
-        "date": "Sat, 26 Dec 2026 12:29:22 GMT"
-    },
-    {
-        "category": "ガジェット：スマートデバイス",
-        "title": "スマートグラスにとって何が大切か？「Ray-Ban Meta」を使って知った - Gadget Gate",
-        "source": "Gadget Gate",
-        "summary": "スマートグラスにとって何が大切か？「Ray-Ban Meta」を使って知った    Gadget Gate",
-        "image": "https://gadget.phileweb.com/wp-content/uploads/2026/12/6928faf265d5865a3406ced15f9246d6.jpg",
-        "link": "https://gadget.phileweb.com/post-140676/",
-        "date": "Sun, 27 Dec 2026 22:00:00 GMT"
     },
     {
         "category": "ガジェット：スマートデバイス",
@@ -739,6 +640,33 @@
     },
     {
         "category": "ガジェット：スマートデバイス",
+        "title": "AIスマートグラスが世界出荷127％増の420万台、メタのMuse対応とアマゾンの配送で用途が広がる - Yahoo!ニュース",
+        "source": "Yahoo!ニュース",
+        "summary": "AIスマートグラスが世界出荷127％増の420万台、メタのMuse対応とアマゾンの配送で用途が広がる    Yahoo!ニュース",
+        "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261228-00109584-forbes-000-1-view.jpg?exp=10800",
+        "link": "https://news.yahoo.co.jp/articles/b7660995ad016db2bcf2e750a147824ec5ea0f6d",
+        "date": "Mon, 28 Dec 2026 00:30:00 GMT"
+    },
+    {
+        "category": "ガジェット：スマートデバイス",
+        "title": "「確認のための出張」を、遠隔支援へ。スマートグラスで現場の映像と音声を共有する「GLAREMO（グラリモ）」の提供を開始 - PR TIMES",
+        "source": "PR TIMES",
+        "summary": "「確認のための出張」を、遠隔支援へ。スマートグラスで現場の映像と音声を共有する「GLAREMO（グラリモ）」の提供を開始    PR TIMES",
+        "image": "https://prcdn.freetls.fastly.net/release_image/150290/55/150290-55-06d11ad444ead63763fb8b9e3542ef24-1672x941.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+        "link": "https://prtimes.com/main/html/rd/p/000000055.000150290.html",
+        "date": "Mon, 28 Dec 2026 03:24:29 GMT"
+    },
+    {
+        "category": "ガジェット：スマートデバイス",
+        "title": "オランダでMeta製スマートグラスが即時販売禁止に - Mogura VR",
+        "source": "Mogura VR",
+        "summary": "オランダでMeta製スマートグラスが即時販売禁止に    Mogura VR",
+        "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdUZCRTNUR1dQVHBla2l2TTdheWlodlRFNTIxTmNaZlhDLVlGbGh3eFBmdVRSOG9NaTZlZFVHclV1Ymxrb18wbVBaeTI1emtDUkdoblBFU3NiOTY3aVV3dWtqLUszeWpocng4SV8wWjNsYzM1T0pta3AtR1ExZTVQaldkMGE?oc=5",
+        "date": "Mon, 28 Dec 2026 05:23:21 GMT"
+    },
+    {
+        "category": "ガジェット：スマートデバイス",
         "title": "スマートグラスが身近になった1年 お気に入りと今後への期待【私の2026】 - Impress Watch",
         "source": "Impress Watch",
         "summary": "スマートグラスが身近になった1年 お気に入りと今後への期待【私の2026】    Impress Watch",
@@ -748,12 +676,12 @@
     },
     {
         "category": "ガジェット：スマートデバイス",
-        "title": "メタのスマートグラス販売停止命令 オランダ地裁、プライバシー懸念 [AIの時代] - 朝日新聞",
+        "title": "スマートグラス「販売停止」 プライバシー侵害懸念 オランダ - 朝日新聞",
         "source": "朝日新聞",
-        "summary": "メタのスマートグラス販売停止命令 オランダ地裁、プライバシー懸念 [AIの時代]    朝日新聞",
-        "image": "https://imgopt.asahi.com/ogp/AS20261225000519_comm.jpg",
-        "link": "https://www.asahi.com/articles/ASVDS6RYBVDSUHBI02VM.html",
-        "date": "Thu, 24 Dec 2026 21:08:52 GMT"
+        "summary": "スマートグラス「販売停止」 プライバシー侵害懸念 オランダ    朝日新聞",
+        "image": "https://imgopt.asahi.com/ogp/AS20261226000258_comm.jpg",
+        "link": "https://www.asahi.com/articles/DA3S16615352.html",
+        "date": "Fri, 25 Dec 2026 20:00:00 GMT"
     },
     {
         "category": "ガジェット：スマートデバイス",
@@ -766,39 +694,12 @@
     },
     {
         "category": "ガジェット：スマートデバイス",
-        "title": "Google、Gemini搭載スマートグラス「Intelligent Eyewear」の販売開始を発表 70言語の翻訳に対応 - Mogura VR",
-        "source": "Mogura VR",
-        "summary": "Google、Gemini搭載スマートグラス「Intelligent Eyewear」の販売開始を発表 70言語の翻訳に対応    Mogura VR",
-        "image": "https://assets.moguravr.com/uploads/2026/12/b91ab0a95a2c2e3803534f69b4d5f513-kix.eps7xzd2wngg.webp",
-        "link": "https://www.moguravr.com/google-intelligent-eyewear-launch/",
-        "date": "Fri, 11 Dec 2026 08:00:00 GMT"
-    },
-    {
-        "category": "ガジェット：スマートデバイス",
-        "title": "メタのスマートグラス、オランダで販売停止命令 プライバシー保護の不備を指摘 - 東京報道新聞",
-        "source": "東京報道新聞",
-        "summary": "メタのスマートグラス、オランダで販売停止命令 プライバシー保護の不備を指摘    東京報道新聞",
-        "image": "https://tokyonewsmedia.com/wp-content/uploads/2026/12/newarta-eyeglasses-5020207-scaled.jpg",
-        "link": "https://tokyonewsmedia.com/archives/32277",
-        "date": "Sun, 27 Dec 2026 14:13:08 GMT"
-    },
-    {
-        "category": "ガジェット：スマートデバイス",
-        "title": "中国でカンニング巧妙化、「米粒大」イヤホンや検索可能なスマートグラス…当局もＡＩ監視カメラなどで対策 - 読売新聞",
-        "source": "読売新聞",
-        "summary": "中国でカンニング巧妙化、「米粒大」イヤホンや検索可能なスマートグラス…当局もＡＩ監視カメラなどで対策    読売新聞",
-        "image": "https://www.yomiuri.co.jp/media/2026/12/20261227-GYT1I00162-1.jpg?type=ogp",
-        "link": "https://www.yomiuri.co.jp/world/20261227-GYT1T00131/",
-        "date": "Sun, 27 Dec 2026 11:46:00 GMT"
-    },
-    {
-        "category": "ガジェット：スマートデバイス",
-        "title": "鳳凰高校、最新機材を追加導入！スマートグラスのアプリ開発から3Dプリンターでのものづくりまで、生徒と教員がCodexを活用中 - PR TIMES",
-        "source": "PR TIMES",
-        "summary": "鳳凰高校、最新機材を追加導入！スマートグラスのアプリ開発から3Dプリンターでのものづくりまで、生徒と教員がCodexを活用中    PR TIMES",
-        "image": "https://prcdn.freetls.fastly.net/release_image/185120/19/185120-19-7e20b441dd294e7c1e7d130de6aa50da-1672x941.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-        "link": "https://prtimes.com/main/html/rd/p/000000019.000185120.html",
-        "date": "Fri, 25 Dec 2026 10:05:39 GMT"
+        "title": "スマートグラスにとって何が大切か？「Ray-Ban Meta」を使って知った - Gadget Gate",
+        "source": "Gadget Gate",
+        "summary": "スマートグラスにとって何が大切か？「Ray-Ban Meta」を使って知った    Gadget Gate",
+        "image": "https://gadget.phileweb.com/wp-content/uploads/2026/12/6928faf265d5865a3406ced15f9246d6.jpg",
+        "link": "https://gadget.phileweb.com/post-140676/",
+        "date": "Sun, 27 Dec 2026 22:00:00 GMT"
     },
     {
         "category": "ガジェット：スマートデバイス",
@@ -810,13 +711,13 @@
         "date": "Thu, 24 Dec 2026 16:41:21 GMT"
     },
     {
-        "category": "ガジェット：カメラ",
-        "title": "デジタルカメラ部門『また明日！』 - 静岡県公式ホームページ",
-        "source": "静岡県公式ホームページ",
-        "summary": "デジタルカメラ部門『また明日！』    静岡県公式ホームページ",
-        "image": "https://www.pref.shizuoka.jp/_template_/_site_/_default_/_res/images/sns/ogimage.png",
-        "link": "https://www.pref.shizuoka.jp/kankosports/kanko/mtfuji/1002778/1002776/1002784/1040330/1002814/1020542.html",
-        "date": "Mon, 21 Dec 2026 17:17:29 GMT"
+        "category": "ガジェット：スマートデバイス",
+        "title": "オランダの裁判所、米メタのAI搭載スマートグラス販売禁止命令“プライバシー保護が不十分” - 日テレNEWS NNN",
+        "source": "日テレNEWS NNN",
+        "summary": "オランダの裁判所、米メタのAI搭載スマートグラス販売禁止命令“プライバシー保護が不十分”    日テレNEWS NNN",
+        "image": "https://news.ntv.co.jp/gimage/n24/articles/8499b495cb8d4e5398bd8813717b61ed/038d4b01-a5b7-4b0f-b566-95a55d20b59f.jpeg?w=1200",
+        "link": "https://news.ntv.co.jp/category/international/4186a564dca043c198204d8b927d1a27",
+        "date": "Thu, 24 Dec 2026 15:46:01 GMT"
     },
     {
         "category": "ガジェット：カメラ",
@@ -826,6 +727,15 @@
         "image": "https://dc.watch.impress.co.jp/img/dcw/list/2167/458/20261223.jpg",
         "link": "https://dc.watch.impress.co.jp/docs/enquete/2167458.html",
         "date": "Thu, 24 Dec 2026 00:00:00 GMT"
+    },
+    {
+        "category": "ガジェット：カメラ",
+        "title": "デジタルカメラ部門『また明日！』 - 静岡県公式ホームページ",
+        "source": "静岡県公式ホームページ",
+        "summary": "デジタルカメラ部門『また明日！』    静岡県公式ホームページ",
+        "image": "https://www.pref.shizuoka.jp/_template_/_site_/_default_/_res/images/sns/ogimage.png",
+        "link": "https://www.pref.shizuoka.jp/kankosports/kanko/mtfuji/1002778/1002776/1002784/1040330/1002814/1020542.html",
+        "date": "Mon, 21 Dec 2026 17:17:29 GMT"
     },
     {
         "category": "ガジェット：カメラ",
@@ -847,21 +757,12 @@
     },
     {
         "category": "ガジェット：カメラ",
-        "title": "(今週のコレオシ) Vlogにピッタリなハンディサイズの格安アクションカメラをご紹介 - エルミタージュ秋葉原",
-        "source": "エルミタージュ秋葉原",
-        "summary": "(今週のコレオシ) Vlogにピッタリなハンディサイズの格安アクションカメラをご紹介    エルミタージュ秋葉原",
+        "title": "持ち直しがみられるデジタルカメラの生産｜その他の研究・分析レポート - 経済産業省",
+        "source": "経済産業省",
+        "summary": "持ち直しがみられるデジタルカメラの生産｜その他の研究・分析レポート    経済産業省",
         "image": "",
-        "link": "https://www.gdm.or.jp/crew/2026/1220/664773",
-        "date": "Sun, 20 Dec 2026 06:28:03 GMT"
-    },
-    {
-        "category": "ガジェット：カメラ",
-        "title": "SUMMIT CREATIVE、アクションカメラ用クイックリリースプレート「SUM-GOPROPLATE-OR / TI」発売 - PRONEWS",
-        "source": "PRONEWS",
-        "summary": "SUMMIT CREATIVE、アクションカメラ用クイックリリースプレート「SUM-GOPROPLATE-OR / TI」発売    PRONEWS",
-        "image": "https://jp.pronews.com/wp-content/uploads/2026/11/261125_SUM-GOPROPLATE-OR.jpg",
-        "link": "https://jp.pronews.com/news/202611291401803699.html",
-        "date": "Sun, 29 Nov 2026 08:00:00 GMT"
+        "link": "https://www.meti.go.jp/statistics/toppage/report/minikaisetsu/hitokoto_kako/20260814hitokoto.html",
+        "date": "Fri, 14 Aug 2026 07:00:00 GMT"
     },
     {
         "category": "ガジェット：カメラ",
@@ -874,12 +775,21 @@
     },
     {
         "category": "ガジェット：カメラ",
-        "title": "持ち直しがみられるデジタルカメラの生産｜その他の研究・分析レポート - 経済産業省",
-        "source": "経済産業省",
-        "summary": "持ち直しがみられるデジタルカメラの生産｜その他の研究・分析レポート    経済産業省",
-        "image": "",
-        "link": "https://www.meti.go.jp/statistics/toppage/report/minikaisetsu/hitokoto_kako/20260814hitokoto.html",
-        "date": "Fri, 14 Aug 2026 07:00:00 GMT"
+        "title": "SUMMIT CREATIVE、アクションカメラ用クイックリリースプレート「SUM-GOPROPLATE-OR / TI」発売 - PRONEWS",
+        "source": "PRONEWS",
+        "summary": "SUMMIT CREATIVE、アクションカメラ用クイックリリースプレート「SUM-GOPROPLATE-OR / TI」発売    PRONEWS",
+        "image": "https://jp.pronews.com/wp-content/uploads/2026/11/261125_SUM-GOPROPLATE-OR.jpg",
+        "link": "https://jp.pronews.com/news/202611291401803699.html",
+        "date": "Sun, 29 Nov 2026 08:00:00 GMT"
+    },
+    {
+        "category": "ガジェット：カメラ",
+        "title": "ミラーレスデジタルカメラ「FUJIFILM X-T6」新発売 | 富士フイルム [日本] - Fujifilm [Global]",
+        "source": "Fujifilm [Global]",
+        "summary": "ミラーレスデジタルカメラ「FUJIFILM X-T6」新発売 | 富士フイルム [日本]    Fujifilm [Global]",
+        "image": "https://asset.fujifilm.com/common/img/fujifilm_ogp.png",
+        "link": "https://www.fujifilm.com/jp/ja/news/list/14248",
+        "date": "Wed, 23 Dec 2026 08:00:00 GMT"
     },
     {
         "category": "ガジェット：カメラ",
@@ -892,21 +802,48 @@
     },
     {
         "category": "ガジェット：カメラ",
-        "title": "【応援購入総額500万円突破】画面のないスケルトンデジタルカメラ「V01D（ヴォイド）」がMakuakeで先行発売中 - Koubo",
-        "source": "Koubo",
-        "summary": "【応援購入総額500万円突破】画面のないスケルトンデジタルカメラ「V01D（ヴォイド）」がMakuakeで先行発売中    Koubo",
+        "title": "中国製アクションカメラを求めて中国へ 海外の消費者が長蛇の列 - 人民網日本語版",
+        "source": "人民網日本語版",
+        "summary": "中国製アクションカメラを求めて中国へ 海外の消費者が長蛇の列    人民網日本語版",
         "image": "",
-        "link": "https://koubo.jp/press-release/prtimes/c192123_r3",
-        "date": "Fri, 25 Dec 2026 01:10:00 GMT"
+        "link": "https://j.people.com.cn/n3/2026/1217/c94476-20530460.html",
+        "date": "Thu, 17 Dec 2026 03:51:00 GMT"
     },
     {
         "category": "ガジェット：充電機器",
-        "title": "Peak Design、薄型65W充電器などデジタルガジェット4製品を発売 - エルミタージュ秋葉原",
-        "source": "エルミタージュ秋葉原",
-        "summary": "Peak Design、薄型65W充電器などデジタルガジェット4製品を発売    エルミタージュ秋葉原",
-        "image": "https://www.gdm.or.jp/wp-content/uploads/2026/12/27/M-CB-1A1M-BK-1_001.jpg",
-        "link": "https://www.gdm.or.jp/pressrelease/2026/1227/666971",
-        "date": "Sun, 27 Dec 2026 07:22:00 GMT"
+        "title": "いつもの充電器に「ちょい足し」したら、Lightningケーブルの持ち歩きをやめられた - ライフハッカー",
+        "source": "ライフハッカー",
+        "summary": "いつもの充電器に「ちょい足し」したら、Lightningケーブルの持ち歩きをやめられた    ライフハッカー",
+        "image": "https://media.loom-app.com/loom/2026/12/25/01e632ee-5559-4145-9608-09def89872de/original.png?w=1200&h=630&f=jpg",
+        "link": "https://www.lifehacker.jp/article/2612-minimal-charger-cable-hack/",
+        "date": "Mon, 28 Dec 2026 10:00:00 GMT"
+    },
+    {
+        "category": "ガジェット：充電機器",
+        "title": "航空機内持ち込みのモバイルバッテリー １月から容量引き下げ - NHKニュース",
+        "source": "NHKニュース",
+        "summary": "航空機内持ち込みのモバイルバッテリー １月から容量引き下げ    NHKニュース",
+        "image": "",
+        "link": "https://news.web.nhk/newsweb/na/nd-20261229de99134",
+        "date": "Mon, 28 Dec 2026 20:33:36 GMT"
+    },
+    {
+        "category": "ガジェット：充電機器",
+        "title": "アンカーの未発表マルチGoモバイルバッテリー、FCCで発見、Apple Find Myに対応 - BigGo ファイナンス",
+        "source": "BigGo ファイナンス",
+        "summary": "アンカーの未発表マルチGoモバイルバッテリー、FCCで発見、Apple Find Myに対応    BigGo ファイナンス",
+        "image": "https://img.biggo.com/AV4PEijOuJez3t39BiYZUdxhxB7l02MTqCOUIEvPKWE/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyLzA4ZWVjMjRkLTJmMjEtNGY5Yi1hMTI0LTQ2MTAxMmQ4ZmY1YV8xNzk4NDk2OTAxX2RlZmF1bHQuanBn.jpg",
+        "link": "https://finance.biggo.jp/news/08eec24d-2f21-4f9b-a124-461012d8ff5a",
+        "date": "Mon, 28 Dec 2026 22:25:00 GMT"
+    },
+    {
+        "category": "ガジェット：充電機器",
+        "title": "シンガポール航空、モバイルバッテリー持込制限 1/1から100Wh以下に強化 - Aviation Wire",
+        "source": "Aviation Wire",
+        "summary": "シンガポール航空、モバイルバッテリー持込制限 1/1から100Wh以下に強化    Aviation Wire",
+        "image": "https://www.aviationwire.jp/wp-content/uploads/2018/04/180328_b0011_777_sia-720.jpg",
+        "link": "https://www.aviationwire.jp/archives/357483",
+        "date": "Mon, 28 Dec 2026 04:45:00 GMT"
     },
     {
         "category": "ガジェット：充電機器",
@@ -919,39 +856,39 @@
     },
     {
         "category": "ガジェット：充電機器",
-        "title": "充電器だって「好き」で選びたい。デスクに置きたくなるデザインの逸品、やっと見つけました - ROOMIE（ルーミー）",
-        "source": "ROOMIE（ルーミー）",
-        "summary": "充電器だって「好き」で選びたい。デスクに置きたくなるデザインの逸品、やっと見つけました    ROOMIE（ルーミー）",
-        "image": "https://media.loom-app.com/roomie/dist/images/2026/12/261224_3in1charger_sam1.jpg?w=1200",
-        "link": "https://www.roomie.jp/2026/12/1963038/",
-        "date": "Sat, 26 Dec 2026 09:45:30 GMT"
+        "title": "ニトリ、1990円の半固体モバイルバッテリー 燃えにくいゲル状電池 - 家電 Watch",
+        "source": "家電 Watch",
+        "summary": "ニトリ、1990円の半固体モバイルバッテリー 燃えにくいゲル状電池    家電 Watch",
+        "image": "https://kaden.watch.impress.co.jp/img/kdw/list/2167/755/001.jpg",
+        "link": "https://kaden.watch.impress.co.jp/docs/news/2167755.html",
+        "date": "Mon, 28 Dec 2026 00:04:00 GMT"
     },
     {
         "category": "ガジェット：充電機器",
-        "title": "最大38%OFFも。UGREENの中身が見える福袋。モバイルバッテリーや充電器、イヤホンも (ギズモード・ジャパン) - Yahoo!ニュース",
+        "title": "「荷物が劇的に軽くなりました」 Anker（アンカー）の“小型充電器”が好評 「充電速度、サイズ、使いやすさのすべてに満足」「デザインもシンプル」（ねとらぼ） - Yahoo!ニュース",
         "source": "Yahoo!ニュース",
-        "summary": "最大38%OFFも。UGREENの中身が見える福袋。モバイルバッテリーや充電器、イヤホンも (ギズモード・ジャパン)    Yahoo!ニュース",
-        "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3VbmSmBtklw3GvXFJcROJ4zx4i-PWDAfd7ljVfRTk2OJu-R0UNdn03F4B9E-B8-oCtapn5xg3m9GrKsJvLFtad5JFHR8Zgy9mCsh8-7FEOQKkCKkBPoz7-6-6gYBmk3sC",
-        "link": "https://news.yahoo.co.jp/articles/852e3f7ad5594288d10059890235b685a4fcab00/images/000",
-        "date": "Sun, 27 Dec 2026 03:30:02 GMT"
+        "summary": "「荷物が劇的に軽くなりました」 Anker（アンカー）の“小型充電器”が好評 「充電速度、サイズ、使いやすさのすべてに満足」「デザインもシンプル」（ねとらぼ）    Yahoo!ニュース",
+        "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261228-10184458-it_nlab-000-1-view.jpg?exp=10800",
+        "link": "https://news.yahoo.co.jp/articles/dc02a042621c0709d2b6204ba62c21da1e1da434",
+        "date": "Mon, 28 Dec 2026 11:45:00 GMT"
     },
     {
         "category": "ガジェット：充電機器",
-        "title": "MSI、ポータブルEV充電器『EZgo』に100V対応ケーブル同梱セットを追加、2027年1月29日発売 - レスポンス（Response.jp）",
-        "source": "レスポンス（Response.jp）",
-        "summary": "MSI、ポータブルEV充電器『EZgo』に100V対応ケーブル同梱セットを追加、2027年1月29日発売    レスポンス（Response.jp）",
-        "image": "https://response.jp/imgs/ogp_f/2273261.png",
-        "link": "https://response.jp/article/2026/12/27/420761.html",
-        "date": "Sun, 27 Dec 2026 05:00:03 GMT"
+        "title": "『UGREEN Uno スタンド付き マグネット式モバイルバッテリー ブラック』が34％オフの5,180円。10000mAh容量と表情表示スクリーンを搭載【Amazon】 - AppBank",
+        "source": "AppBank",
+        "summary": "『UGREEN Uno スタンド付き マグネット式モバイルバッテリー ブラック』が34％オフの5,180円。10000mAh容量と表情表示スクリーンを搭載【Amazon】    AppBank",
+        "image": "https://www.appbank.net/wp-content/uploads/2026/12/amazon-deal-appbank-b0d7cg2phm-20261228-hero.jpg",
+        "link": "https://www.appbank.net/2026/12/29/iphone-news/3217741.php",
+        "date": "Mon, 28 Dec 2026 22:20:00 GMT"
     },
     {
         "category": "ガジェット：充電機器",
-        "title": "ニトリ、半固体モバイルバッテリー3タイプ発売。5000mAhで1990円から ガジェットの新シリーズ「life+one」第1弾 - INTERNET Watch",
-        "source": "INTERNET Watch",
-        "summary": "ニトリ、半固体モバイルバッテリー3タイプ発売。5000mAhで1990円から ガジェットの新シリーズ「life+one」第1弾    INTERNET Watch",
-        "image": "https://internet.watch.impress.co.jp/img/iw/list/2167/808/01.png",
-        "link": "https://internet.watch.impress.co.jp/docs/news/2167808.html",
-        "date": "Thu, 24 Dec 2026 21:30:00 GMT"
+        "title": "定期航空協会、機内のモバイルバッテリー取り扱いを2027年1月1日から統一 100Whまでに変更 - TRAICY（トライシー）",
+        "source": "TRAICY（トライシー）",
+        "summary": "定期航空協会、機内のモバイルバッテリー取り扱いを2027年1月1日から統一 100Whまでに変更    TRAICY（トライシー）",
+        "image": "https://www.traicy.com/wp-content/uploads/2023/03/DSC_3230.jpeg",
+        "link": "https://www.traicy.com/posts/20261228402365/",
+        "date": "Mon, 28 Dec 2026 02:37:59 GMT"
     },
     {
         "category": "ガジェット：充電機器",
@@ -961,32 +898,5 @@
         "image": "https://prcdn.freetls.fastly.net/release_image/89028/229/89028-229-714cf184dea3e42c4aefd3801c470324-1440x900.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
         "link": "https://prtimes.com/main/html/rd/p/000000229.000089028.html",
         "date": "Thu, 24 Dec 2026 05:00:02 GMT"
-    },
-    {
-        "category": "ガジェット：充電機器",
-        "title": "家庭用EVスマート充電器を開発するmarutope、シードラウンドで1億円を調達 - BRIDGE（ブリッジ）",
-        "source": "BRIDGE（ブリッジ）",
-        "summary": "家庭用EVスマート充電器を開発するmarutope、シードラウンドで1億円を調達    BRIDGE（ブリッジ）",
-        "image": "",
-        "link": "https://thebridge.jp/2026/12/marutope-seed-ev-charger",
-        "date": "Wed, 23 Dec 2026 23:34:00 GMT"
-    },
-    {
-        "category": "ガジェット：充電機器",
-        "title": "BYD AUTO 熊本、EV急速充電器「FLASH」設置へ…CHAdeMO・NACS両規格に対応 - au Webポータル",
-        "source": "au Webポータル",
-        "summary": "BYD AUTO 熊本、EV急速充電器「FLASH」設置へ…CHAdeMO・NACS両規格に対応    au Webポータル",
-        "image": "https://portal.auone.jp/media/thumbnails/2026/12/27/https___news_jp_i_1510037098760225202_w640.webp",
-        "link": "https://article.auone.jp/0f965377-5232-4e5a-acd8-aaeca13b8249",
-        "date": "Sun, 27 Dec 2026 21:48:19 GMT"
-    },
-    {
-        "category": "ガジェット：充電機器",
-        "title": "発火事故防ぐ充電器ロッカー いばらきデザインセレクション大賞に [茨城県] - 朝日新聞",
-        "source": "朝日新聞",
-        "summary": "発火事故防ぐ充電器ロッカー いばらきデザインセレクション大賞に [茨城県]    朝日新聞",
-        "image": "",
-        "link": "https://www.asahi.com/articles/ASVDS4Q4DVDSUJHB00FM.html",
-        "date": "Fri, 25 Dec 2026 02:15:00 GMT"
     }
 ]
